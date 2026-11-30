@@ -1,0 +1,13 @@
+{"label":"QOBIYA · BLED","slides":[
+{"bg":"street","it":["Quando torni al bled<br>e ti serve un <b>taxi</b>…","Quando torni al bled e ti serve un taxi…"],"fr":["Quand t'es au bled<br>et t'as besoin d'un <b>taxi</b>…","Quand t'es au bled et t'as besoin d'un taxi…"]},
+{"bg":"street","taxi":"pass","it":["<span class='ar'>طاكسي! طاكسي!</span>","طاكسي! طاكسي!"],"fr":["<span class='ar'>طاكسي! طاكسي!</span>","طاكسي! طاكسي!"]},
+{"bg":"street","it":["Pieno. 😐","Pieno."],"fr":["Complet. 😐","Complet."]},
+{"bg":"street","taxi":"stop","it":["<span class='ar'>مول الطاكسي!</span>","مول الطاكسي!"],"fr":["<span class='ar'>مول الطاكسي!</span>","مول الطاكسي!"]},
+{"bg":"street","taxi":"still","voice":"driver","it":["<span class='ar'>فين غادي؟</span><br><small>« Dove vai? »</small>","فين غادي؟"],"fr":["<span class='ar'>فين غادي؟</span><br><small>« Tu vas où ? »</small>","فين غادي؟"]},
+{"bg":"street","taxi":"still","it":["<span class='ar'>للمدينة</span><br><small>« In medina. »</small>","للمدينة"],"fr":["<span class='ar'>للمدينة</span><br><small>« À la médina. »</small>","للمدينة"]},
+{"bg":"street","taxi":"leave","voice":"driver","it":["<span class='ar'>ماشي طريقي</span><br><small>« Non è la mia strada. »</small>","ماشي طريقي"],"fr":["<span class='ar'>ماشي طريقي</span><br><small>« C'est pas ma route. »</small>","ماشي طريقي"]},
+{"bg":"zel","it":["E tu, come sempre…","E tu, come sempre…"],"fr":["Et toi, comme toujours…","Et toi, comme toujours…"]},
+{"bg":"backfull","it":["<span class='ar'>ماشي مشكل</span>","ماشي مشكل"],"fr":["<span class='ar'>ماشي مشكل</span>","ماشي مشكل"]},
+{"bg":"moultaxi","it":["Nuovo disegno?","Nuovo disegno: مول الطاكسي. Lo vuoi? Scrivi TAXI nei commenti."],"fr":["Nouveau design ?","Nouveau design : مول الطاكسي. Tu le veux ? Écris TAXI en commentaire."]},
+{"bg":"redbg","red":true,"it":["Scrivi <b style='font-size:150px'>TAXI</b><br>nei commenti<br><small>e DROP in DM per la lista</small>","Scrivi taxi nei commenti, e drop in DM per la lista."],"fr":["Écris <b style='font-size:150px'>TAXI</b><br>en commentaire<br><small>et DROP en DM pour la liste</small>","Écris taxi en commentaire, et drop en DM pour la liste."]}
+]}

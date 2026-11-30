@@ -24,5 +24,8 @@ Ritmo: 2 video + 3 post a settimana, IG 19:00 / TikTok 19:30. Rispettare limite 
 - 18/12 · ep02_fr.mp4 · "Ép. 2 — Comment naît un sweat Qobiya : une phrase qu'on dit tous, lettres latines et arabes, sweat oversize noir. Pas de stock : je vous demande d'abord. Tu prends lequel ? 📩 Écris DROP en DM (45 € au lieu de 55 €) #qobiya #darija #streetwear #maroc #mre"
 
 
+- 20/12 · moul_taxi_fr.mp4 · "Quand t'es au bled et t'as besoin d'un taxi 🚕😭 « ماشي طريقي »… Nouveau design MOUL TAXI : tu le veux ? Écris TAXI en commentaire 👇 📩 DROP en DM pour la liste · IT: quando torni al bled e ti serve un taxi #taxi #bled #mre #darija #maroc #casablanca #qobiya #humour"
+- 22/12 · moul_taxi_it.mp4 · "Quando torni al bled e ti serve un taxi 🚕😭 « ماشي طريقي »… Nuovo disegno MOUL TAXI: lo vuoi? Scrivi TAXI nei commenti 👇 📩 DROP in DM per la lista #taxi #bled #mre #darija #marocchini #qobiya"
+
 ## Già programmati in Buffer
 - Post TikTok 1–6 (1/12–11/12, 19:30) con mockup veri · 12/12 mre_quand_fr (IG+TT) · 14/12 ep02_it (IG+TT)

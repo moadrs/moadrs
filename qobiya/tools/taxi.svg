@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" width="640" height="330">
+  <!-- petit taxi (side view, hatchback) -->
+  <g stroke="#141414" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+    <!-- roof sign -->
+    <rect x="250" y="18" width="130" height="44" rx="8" fill="#F3E9D2"/>
+    <!-- body -->
+    <path d="M40 220 Q40 175 85 168 L160 160 L215 85 Q228 70 250 70 L420 70 Q448 70 462 92 L515 160 L575 172 Q610 180 612 215 L612 245 Q612 262 595 262 L55 262 Q40 262 40 245 Z" fill="#D7262B"/>
+    <!-- windows -->
+    <path d="M232 98 Q240 88 255 88 L318 88 L318 160 L182 160 Z" fill="#2A2A2A"/>
+    <path d="M338 88 L415 88 Q432 88 442 102 L486 160 L338 160 Z" fill="#2A2A2A"/>
+    <!-- door line & handle -->
+    <path d="M328 165 L328 250" fill="none"/>
+    <path d="M285 185 L305 185 M362 185 L382 185" fill="none"/>
+    <!-- bumpers / lights -->
+    <rect x="585" y="190" width="30" height="22" rx="5" fill="#F3E9D2"/>
+    <rect x="36" y="192" width="26" height="20" rx="5" fill="#F2A33A"/>
+    <!-- wheels -->
+    <circle cx="160" cy="262" r="48" fill="#141414"/>
+    <circle cx="490" cy="262" r="48" fill="#141414"/>
+  </g>
+  <circle cx="160" cy="262" r="20" fill="#9A9A9A"/>
+  <circle cx="490" cy="262" r="20" fill="#9A9A9A"/>
+  <text x="315" y="50" text-anchor="middle" font-family="Anton, Impact, sans-serif" font-size="30" fill="#141414" letter-spacing="2">TAXI</text>
+  <!-- door number -->
+  <text x="250" y="235" text-anchor="middle" font-family="Anton, Impact, sans-serif" font-size="34" fill="#F3E9D2">212</text>
+</svg>
