@@ -1,0 +1,23 @@
+# QOBIYA — note di progetto
+
+## Account
+- Instagram: @212qobiya · TikTok: @212qobiya (collegati a Buffer, org "My organization")
+- Buffer channel ID — Instagram 212qobiya: `6b0d80008541f09ecbf6325c` · TikTok 212qobiya: `6b0d81d18541f09ecbf652f5`
+- Non pubblicare mai su @raisscustom.
+- Media pubblici per Buffer: Hugging Face dataset `Moadrs/qobiya-media` (URL `https://huggingface.co/datasets/Moadrs/qobiya-media/resolve/main/<file>`)
+
+## Voce (ElevenLabs)
+- Voice ID: `SAEgqEoKAhh3ITNMHbOP` · modello: `eleven_v4` (stessa voce del video v6 approvato)
+- Frasi in darija scritte in **arabo** (suonano meglio). Niente numeri/note nel testo.
+- Video con voce IA → etichetta "AI generated" attiva su Instagram e TikTok.
+
+## Strategia (fase 0, budget 0 €)
+- Lista d'attesa: "Scrivi DROP in DM" → risposta con 3 domande (disegno, taglia, città).
+- Obiettivo: 100 iscritti gratis → poi 1 campione Printful (Bella+Canvas 4719 nera, logo centro + MACHI MOCHKIL retro).
+- Test lingua: Ep.01 IT (30/11) vs Ep.01 FR (2/12): vince chi fa più DROP / 1000 views.
+- Prezzo lancio: 45 € iscritti (55 € pieno).
+
+## File
+- `social/` video e post pubblicati · `design/` file di stampa 4500×5400 · `brand/` logo e mockup
+- `tools/make_ep.py <voice_id> <it|fr> <out.mp4>` rigenera l'Ep.01 (richiede Playwright + ffmpeg)
+- `QOBIYA_kit_lancio.md` didascalie, calendario, risposte pronte

@@ -1,0 +1,46 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../fonts/fonts.css">
+<style>
+body{margin:0;background:transparent}
+.bg{width:1080px;height:1920px;position:relative;overflow:hidden}
+.bg img.full{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.bg .dim{position:absolute;inset:0}
+.bg svg{position:absolute;inset:0}
+.t{width:1080px;height:1920px;color:#F3E9D2;display:flex;align-items:center;justify-content:center;text-align:center;position:relative;font-family:'Space Grotesk';font-weight:700;font-size:96px;line-height:1.15;padding:0 90px;box-sizing:border-box;text-shadow:0 6px 30px rgba(0,0,0,.65)}
+.t b{color:#E2302A;font-family:Anton;font-weight:400;font-size:200px;letter-spacing:2px}
+.ar{font-family:'Aref Ruqaa';color:#E2302A;font-size:160px}
+small{font-size:56px;color:#e4dccb;font-weight:500}
+.top{position:absolute;top:150px;left:0;right:0;font-size:34px;letter-spacing:14px;color:#d8d0bf;font-weight:700;opacity:.8}
+.bar{position:absolute;bottom:260px;left:90px;right:90px;height:6px;background:rgba(255,255,255,.18)}.bar i{display:block;height:100%;background:#E2302A}
+.box{background:rgba(10,10,10,.55);padding:50px 60px;border-radius:28px;backdrop-filter:blur(2px)}
+.onred b{color:#F3E9D2}.onred .ar{color:#F3E9D2}.onred .bar i{background:#F3E9D2}
+</style></head><body><div id="root"></div>
+<script>
+const L=DATA.lines;
+const ZEL=(stroke,op,bg)=>{let s=`<svg width="1080" height="1920" viewBox="0 0 1080 1920"><rect width="1080" height="1920" fill="${bg}"/><g fill="none" stroke="${stroke}" stroke-opacity="${op}" stroke-width="3">`;
+ for(let y=-90;y<2010;y+=180)for(let x=-90;x<1170;x+=180){s+=`<rect x="${x-55}" y="${y-55}" width="110" height="110"/><rect x="${x-55}" y="${y-55}" width="110" height="110" transform="rotate(45 ${x} ${y})"/><circle cx="${x+90}" cy="${y+90}" r="22"/>`}
+ return s+'</g></svg>'};
+const IMG=(src,dim,blur)=>`<img class="full" src="${src}" style="filter:blur(${blur}px) saturate(1.1);transform:scale(1.45)"><div class="dim" style="background:${dim}"></div>`;
+const OLD='/root/.claude/uploads/ab5ed6ef-a6eb-5b64-a124-f4410bb36e92/';
+const BG=[
+ `<div style="position:absolute;inset:0;background:#141414"></div><img src="../../printful/t_front.png" style="position:absolute;left:-60px;top:600px;width:1200px;opacity:.4">`,
+ ZEL('#F3E9D2',.09,'#141414'),
+ IMG(OLD+'6a6f294b-image.png','rgba(10,10,10,.55)',6),
+ ZEL('#000',.18,'#C3241E'),
+ IMG(OLD+'020959fa-image.png','rgba(10,10,10,.55)',10),
+ IMG(OLD+'f9da820c-image.png','rgba(10,10,10,.55)',10),
+ ZEL('#E2302A',.22,'#141414'),
+ ZEL('#F3E9D2',.09,'#141414'),
+ `<div style="position:absolute;inset:0;background:#141414"></div><img src="../../printful/t_back_mm.png" style="position:absolute;left:-60px;top:700px;width:1200px;opacity:.18">`,
+ ZEL('#000',.18,'#C3241E'),
+ `<div style="position:absolute;inset:0;background:radial-gradient(circle at 50% 55%,#2a2a2a,#0e0e0e)"></div><img src="../../printful/t_back_mm.png" style="position:absolute;left:40px;top:560px;width:1000px;opacity:.9">`,
+];
+const RED=[3,9];
+const r=document.getElementById('root');
+L.forEach((t,i)=>{
+ const b=document.createElement('div');b.className='bg';b.id='b'+i;b.innerHTML=BG[i];r.appendChild(b);
+ const d=document.createElement('div');d.className='t'+(RED.includes(i)?' onred':'');d.id='t'+i;
+ let inner = t==='LOGO' ? '<img src="../../printful/logo_centro_3000px.png" style="width:820px"><div style="font-size:60px;margin-top:40px">La felpa, in darija.</div>' : t;
+ if(i===10) inner=`<div style="position:absolute;top:300px;left:0;right:0">${t}</div>`;
+ d.innerHTML=`<div class="top">QOBIYA · EP. 01</div><div>${inner}</div><div class="bar"><i style="width:${(i+1)/L.length*100}%"></i></div>`;
+ r.appendChild(d)});
+</script></body></html>
