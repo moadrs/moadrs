@@ -7,7 +7,7 @@ Voice: ElevenLabs SAEgqEoKAhh3ITNMHbOP, model eleven_v4 (darija written in Arabi
 import json, subprocess, urllib.request, sys, os, re
 SPEC, LANG, OUT = sys.argv[1], sys.argv[2], os.path.abspath(sys.argv[3])
 VOICE, MODEL = "SAEgqEoKAhh3ITNMHbOP", "eleven_v4"
-VOICES = {"me": VOICE, "driver": "32EUqbrxIdQ6WdOG6XPM"}
+VOICES = {"me": VOICE, "driver": "VR6AewLTigWG4xSOukaG"}
 TOOLS = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(TOOLS)
 spec = json.load(open(SPEC))
