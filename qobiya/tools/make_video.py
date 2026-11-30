@@ -7,7 +7,7 @@ Voice: ElevenLabs SAEgqEoKAhh3ITNMHbOP, model eleven_v4 (darija written in Arabi
 import json, subprocess, urllib.request, sys, os, re
 SPEC, LANG, OUT = sys.argv[1], sys.argv[2], os.path.abspath(sys.argv[3])
 VOICE, MODEL = "SAEgqEoKAhh3ITNMHbOP", "eleven_v4"
-VOICES = {"me": VOICE, "driver": "VR6AewLTigWG4xSOukaG"}
+VOICES = {"me": VOICE, "driver": "VR6AewLTigWG4xSOukaG", "seller": "VR6AewLTigWG4xSOukaG", "zia": "XrExE9yKIg1WjnnlVkGX"}
 TOOLS = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(TOOLS)
 spec = json.load(open(SPEC))
@@ -45,7 +45,7 @@ run("ffmpeg","-y","-v","error","-f","concat","-safe","0","-i","a.txt","voice.wav
 D = os.path.join(ROOT, "design"); O = "/root/.claude/uploads/ab5ed6ef-a6eb-5b64-a124-f4410bb36e92/"
 html = open(os.path.join(TOOLS, "slides_template.html")).read()
 data = {"label": spec["label"], "design": "file://" + D, "mock": "file://" + os.path.join(ROOT, "mockup"), "old": "file://" + O, "fonts": "file://" + os.path.join(TOOLS, "fonts"),
-        "slides": [{"bg": s["bg"], "red": s.get("red", False), "html": s[LANG][0], "tag": {"it":"La felpa, in darija.","fr":"Le sweat, en darija."}[LANG]} for s in slides], "n": len(slides)}
+        "slides": [{"bg": s["bg"], "red": s.get("red", False), "glasses": s.get("glasses", 0), "html": s[LANG][0], "tag": {"it":"La felpa, in darija.","fr":"Le sweat, en darija."}[LANG]} for s in slides], "n": len(slides)}
 open("page.html","w").write(html.replace("__DATA__", json.dumps(data, ensure_ascii=False)).replace("__FONTS__", "file://" + os.path.join(TOOLS, "fonts") + "/fonts.css"))
 open("r.js","w").write(f"""const {{ chromium }} = require('playwright');
 (async()=>{{const b=await chromium.launch();const p=await b.newPage({{viewport:{{width:1080,height:1920}}}});
