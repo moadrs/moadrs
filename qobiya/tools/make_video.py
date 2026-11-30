@@ -4,7 +4,7 @@ spec: {"label": "QOBIYA · EP. 02", "slides": [{"bg": "<key>", "red": bool, "it"
 bg keys: zel, zelred, redbg, front, back, backfull, old_smile, old_morocco, old_front, atay, safi, trio
 Voice: ElevenLabs SAEgqEoKAhh3ITNMHbOP, model eleven_v4 (darija written in Arabic).
 """
-import json, subprocess, urllib.request, sys, os
+import json, subprocess, urllib.request, sys, os, re
 SPEC, LANG, OUT = sys.argv[1], sys.argv[2], os.path.abspath(sys.argv[3])
 VOICE, MODEL = "SAEgqEoKAhh3ITNMHbOP", "eleven_v4"
 VOICES = {"me": VOICE, "driver": "32EUqbrxIdQ6WdOG6XPM"}
@@ -18,9 +18,13 @@ def dur(f): return float(subprocess.check_output(["ffprobe","-v","error","-show_
 slides = spec["slides"]; durs = []
 for i, s in enumerate(slides):
     spoken = s[LANG][1]
-    if spoken:
+    if spoken and os.environ.get("REUSE") and os.path.exists(f"r{i}.mp3"):
+        run("ffmpeg","-y","-v","error","-i",f"r{i}.mp3","-af","silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse","-ar","44100","-ac","2",f"t{i}.wav")
+        d = dur(f"t{i}.wav") + (1.4 if i == len(slides)-1 else 0.45) + 0.15
+        run("ffmpeg","-y","-v","error","-i",f"t{i}.wav","-af",f"adelay=150|150,apad=whole_dur={d:.3f}",f"p{i}.wav")
+    elif spoken:
         req = urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{VOICES[s.get('voice','me')]}?output_format=mp3_44100_128",
-            data=json.dumps({"text": spoken, "model_id": MODEL}).encode(),
+            data=json.dumps(dict({"text": spoken, "model_id": MODEL}, **({"language_code": "ar"} if not re.search(r"[A-Za-zÀ-ÿ]", spoken) else {}))).encode(),
             headers={"xi-api-key": "dummy", "Content-Type": "application/json"})
         open(f"r{i}.mp3", "wb").write(urllib.request.urlopen(req).read())
         run("ffmpeg","-y","-v","error","-i",f"r{i}.mp3","-af","silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse","-ar","44100","-ac","2",f"t{i}.wav")
