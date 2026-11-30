@@ -33,6 +33,12 @@ for i, s in enumerate(slides):
     else:
         d = s.get("hold", 1.6)
         run("ffmpeg","-y","-v","error","-f","lavfi","-i","anullsrc=r=44100:cl=stereo","-t",f"{d:.3f}",f"p{i}.wav")
+    for k, fx in enumerate(s.get("sfx", [])):
+        src = os.path.join(TOOLS, "sfx", fx["f"] + ".mp3"); ms = int(fx.get("at", 0) * 1000)
+        run("ffmpeg","-y","-v","error","-i",f"p{i}.wav","-i",src,"-filter_complex",
+            f"[1:a]volume={fx.get('vol',0.5)},adelay={ms}|{ms},atrim=0:{d:.3f}[f];[0:a][f]amix=inputs=2:duration=first:normalize=0[o]",
+            "-map","[o]","-ar","44100","-ac","2",f"p{i}_m.wav")
+        os.replace(f"p{i}_m.wav", f"p{i}.wav")
     durs.append(d)
 open("a.txt","w").write("".join(f"file 'p{i}.wav'\n" for i in range(len(slides))))
 run("ffmpeg","-y","-v","error","-f","concat","-safe","0","-i","a.txt","voice.wav")

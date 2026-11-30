@@ -10,6 +10,13 @@
 "fr": [
 "Quand t'es au bled<br>et t'as besoin d'un <b>taxi</b>…",
 "Quand t'es au bled et t'as besoin d'un taxi…"
+],
+"sfx": [
+{
+"f": "idle",
+"at": 0,
+"vol": 0.15
+}
 ]
 },
 {
@@ -22,6 +29,13 @@
 "fr": [
 "<span class='ar'>طاكسي! طاكسي!</span>",
 "طاكسي! طاكسي!"
+],
+"sfx": [
+{
+"f": "horn",
+"at": 0.4,
+"vol": 0.45
+}
 ]
 },
 {
@@ -45,6 +59,13 @@
 "fr": [
 "<span class='ar'>آ مول الطاكسي! وقف!</span>",
 "آ مول الطاكسي! وقف!"
+],
+"sfx": [
+{
+"f": "brake",
+"at": 0.2,
+"vol": 0.5
+}
 ]
 },
 {
@@ -58,6 +79,13 @@
 "fr": [
 "<span class='ar'>فين غادي؟</span><br><small>« Tu vas où ? »</small>",
 "فين غادي؟"
+],
+"sfx": [
+{
+"f": "idle",
+"at": 0,
+"vol": 0.2
+}
 ]
 },
 {
@@ -70,6 +98,13 @@
 "fr": [
 "<span class='ar'>للمدينة</span><br><small>« À la médina. »</small>",
 "للمدينة"
+],
+"sfx": [
+{
+"f": "idle",
+"at": 0,
+"vol": 0.2
+}
 ]
 },
 {
@@ -83,6 +118,13 @@
 "fr": [
 "<span class='ar'>ماشي طريقي</span><br><small>« C'est pas ma route. »</small>",
 "Mâchi trîqi."
+],
+"sfx": [
+{
+"f": "away",
+"at": 0.6,
+"vol": 0.5
+}
 ]
 },
 {
