@@ -22,7 +22,7 @@ const ZEL=(stroke,op,bg)=>{let s=`<svg width="1080" height="1920" viewBox="0 0 1
 const IMG=(src,dim,blur)=>`<img class="full" src="${src}" style="filter:blur(${blur}px) saturate(1.1);transform:scale(1.45)"><div class="dim" style="background:${dim}"></div>`;
 const OLD='/root/.claude/uploads/ab5ed6ef-a6eb-5b64-a124-f4410bb36e92/';
 const BG=[
- `<div style="position:absolute;inset:0;background:#141414"></div><img src="../../printful/t_front.png" style="position:absolute;left:-60px;top:600px;width:1200px;opacity:.4">`,
+ `<div style="position:absolute;inset:0;background:#141414"></div><img src="/home/user/moadrs/qobiya/mockup/front_flat.png" style="position:absolute;left:-60px;top:640px;width:1200px;opacity:.35">`,
  ZEL('#F3E9D2',.09,'#141414'),
  IMG(OLD+'6a6f294b-image.png','rgba(10,10,10,.55)',6),
  ZEL('#000',.18,'#C3241E'),
@@ -30,9 +30,9 @@ const BG=[
  IMG(OLD+'f9da820c-image.png','rgba(10,10,10,.55)',10),
  ZEL('#E2302A',.22,'#141414'),
  ZEL('#F3E9D2',.09,'#141414'),
- `<div style="position:absolute;inset:0;background:#141414"></div><img src="../../printful/t_back_mm.png" style="position:absolute;left:-60px;top:700px;width:1200px;opacity:.18">`,
+ `<div style="position:absolute;inset:0;background:#141414"></div><img src="/home/user/moadrs/qobiya/mockup/mm_back_flat.png" style="position:absolute;left:-60px;top:700px;width:1200px;opacity:.22">`,
  ZEL('#000',.18,'#C3241E'),
- `<div style="position:absolute;inset:0;background:radial-gradient(circle at 50% 55%,#2a2a2a,#0e0e0e)"></div><img src="../../printful/t_back_mm.png" style="position:absolute;left:40px;top:560px;width:1000px;opacity:.9">`,
+ `<div style="position:absolute;inset:0;background:radial-gradient(circle at 50% 55%,#2a2a2a,#0e0e0e)"></div><img src="/home/user/moadrs/qobiya/mockup/mm_back_model.png" style="position:absolute;left:0px;top:560px;width:1080px">`,
 ];
 const RED=[3,9];
 const r=document.getElementById('root');

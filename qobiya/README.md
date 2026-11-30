@@ -18,6 +18,7 @@
 - Prezzo lancio: 45 € iscritti (55 € pieno).
 
 ## File
-- `social/` video e post pubblicati · `design/` file di stampa 4500×5400 · `brand/` logo e mockup
+- `social/` video e post pubblicati · `mockup/` foto Printful della felpa vera (Bella+Canvas 4719 nera) — usare sempre queste, non i disegni · `design/` file di stampa 4500×5400 · `brand/` logo
 - `tools/make_ep.py <voice_id> <it|fr> <out.mp4>` rigenera l'Ep.01 (richiede Playwright + ffmpeg)
 - `QOBIYA_kit_lancio.md` didascalie, calendario, risposte pronte
+- `tools/make_video.py specs/<x>.json <it|fr> social/<out>.mp4` crea nuovi video (stile + voce + mockup veri)

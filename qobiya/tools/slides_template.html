@@ -21,19 +21,22 @@ const ZEL=(stroke,op,bg)=>{let s=`<svg width="1080" height="1920"><rect width="1
 const IMG=(src,blur)=>`<img class="full" src="${src}" style="filter:blur(${blur}px);transform:scale(1.45)"><div style="position:absolute;inset:0;background:rgba(10,10,10,.55)"></div>`;
 const DARK='<div style="position:absolute;inset:0;background:#141414"></div>';
 const des=(f,top,w,op)=>`${DARK}<img src="${D.design}/${f}" style="position:absolute;left:${(1080-w)/2}px;top:${top}px;width:${w}px;opacity:${op}">`;
+const mk=(f,top,w,op)=>`${DARK}<img src="${D.mock}/${f}" style="position:absolute;left:${(1080-w)/2}px;top:${top}px;width:${w}px;opacity:${op}">`;
+const RAD='<div style="position:absolute;inset:0;background:radial-gradient(circle at 50% 55%,#2e2e2e,#0e0e0e)"></div>';
+const mkf=(f,top,w)=>`${RAD}<img src="${D.mock}/${f}" style="position:absolute;left:${(1080-w)/2}px;top:${top}px;width:${w}px">`;
 const BG={
  zel:ZEL('#F3E9D2',.09,'#141414'), zelred:ZEL('#E2302A',.22,'#141414'), redbg:ZEL('#000',.18,'#C3241E'),
- front:des('t_front.png',600,1200,.4), back:des('t_back_mm.png',700,1200,.22),
- backfull:`<div style="position:absolute;inset:0;background:radial-gradient(circle at 50% 55%,#2a2a2a,#0e0e0e)"></div><img src="${D.design}/t_back_mm.png" style="position:absolute;left:40px;top:640px;width:1000px;opacity:.9">`,
- frontfull:`<div style="position:absolute;inset:0;background:radial-gradient(circle at 50% 55%,#2a2a2a,#0e0e0e)"></div><img src="${D.design}/t_front.png" style="position:absolute;left:40px;top:640px;width:1000px;opacity:.9">`,
+ front:mk('front_flat.png',620,1200,.35), back:mk('mm_back_flat.png',620,1200,.3),
+ backfull:mkf('mm_back_model.png',560,1080),
+ frontfull:mkf('front_model_m.png',560,1080), frontfemale:mkf('front_model_f.png',560,1080), couple:mkf('couple.png',560,1080), atayfull:mkf('atay_back_model.png',560,1080), safifull:mkf('safi_back_model.png',560,1080),
  old_smile:IMG(D.old+'020959fa-image.png',10), old_morocco:IMG(D.old+'f9da820c-image.png',10), old_front:IMG(D.old+'6a6f294b-image.png',6),
  mmdesign:des('mm_retro_4500x5400.png',560,900,.95), atay:des('atay_retro_4500x5400.png',560,900,.95), safi:des('safi_retro_4500x5400.png',560,900,.95),
- trio:`${DARK}<img src="${D.design}/mm_retro_4500x5400.png" style="position:absolute;left:10px;top:900px;width:360px"><img src="${D.design}/atay_retro_4500x5400.png" style="position:absolute;left:360px;top:900px;width:360px"><img src="${D.design}/safi_retro_4500x5400.png" style="position:absolute;left:710px;top:900px;width:360px">`,
+ trio:`${RAD}<img src="${D.mock}/mm_back_flat.png" style="position:absolute;left:0px;top:880px;width:370px"><img src="${D.mock}/atay_back_flat.png" style="position:absolute;left:355px;top:880px;width:370px"><img src="${D.mock}/safi_back_flat.png" style="position:absolute;left:710px;top:880px;width:370px">`,
 };
 const r=document.getElementById('root');
 D.slides.forEach((s,i)=>{
  const b=document.createElement('div');b.className='bg';b.id='b'+i;b.innerHTML=BG[s.bg];r.appendChild(b);
- const up=['backfull','frontfull','mmdesign','atay','safi','trio'].includes(s.bg);
+ const up=['backfull','frontfull','frontfemale','couple','atayfull','safifull','mmdesign','atay','safi','trio'].includes(s.bg);
  const d=document.createElement('div');d.className='t'+(s.red?' onred':'')+(up?' upper':'');d.id='t'+i;
  const inner=s.html==='LOGO'?`<img src="${D.design}/logo_centro_3000px.png" style="width:820px"><div style="font-size:60px;margin-top:40px">${s.tag||''}</div>`:s.html;
  d.innerHTML=`<div class="top">${D.label}</div><div>${inner}</div><div class="bar"><i style="width:${(i+1)/D.n*100}%"></i></div>`;
