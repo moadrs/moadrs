@@ -1,0 +1,54 @@
+{
+"label": "QOBIYA",
+"slides": [
+{
+"bg": "old_smile",
+"it": [
+"",
+""
+],
+"fr": [
+"Ils pensaient<br>que c'était <b>fini</b>…",
+"Ils pensaient que c'était fini…"
+]
+},
+{
+"bg": "zelred",
+"it": [
+"",
+""
+],
+"fr": [
+"LOGO",
+"قبية revient."
+]
+},
+{
+"bg": "backfull",
+"it": [
+"",
+""
+],
+"fr": [
+"Plus <b>fort.</b>",
+"Plus fort."
+]
+},
+{
+"bg": "redbg",
+"red": true,
+"it": [
+"",
+""
+],
+"fr": [
+"<b style='font-size:140px'>@212qobiya</b><br><small>Abonne-toi 👀</small>",
+"Abonne-toi."
+]
+}
+],
+"tag": {
+"it": "",
+"fr": "REVIENT."
+}
+}

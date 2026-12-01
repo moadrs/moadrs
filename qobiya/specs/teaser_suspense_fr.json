@@ -1,0 +1,89 @@
+{
+"label": "",
+"tag": {
+"it": "",
+"fr": "BIENTÔT."
+},
+"slides": [
+{
+"bg": "dark",
+"it": [
+"",
+""
+],
+"fr": [
+"Ils pensaient<br>que c'était <b>fini</b>…",
+"Ils pensaient que c'était fini…"
+]
+},
+{
+"bg": "dark",
+"hold": 1.2,
+"it": [
+"",
+""
+],
+"fr": [
+"…",
+""
+]
+},
+{
+"bg": "dark",
+"it": [
+"",
+""
+],
+"fr": [
+"Ils avaient <b>tort.</b>",
+"Ils avaient tort."
+]
+},
+{
+"bg": "old_smile",
+"it": [
+"",
+""
+],
+"fr": [
+"On revient.",
+"On revient."
+]
+},
+{
+"bg": "zelred",
+"it": [
+"",
+""
+],
+"fr": [
+"Plus <b>fort.</b>",
+"Plus fort."
+]
+},
+{
+"bg": "dark",
+"hold": 2.2,
+"it": [
+"",
+""
+],
+"fr": [
+"LOGO",
+""
+]
+},
+{
+"bg": "dark",
+"hold": 1.6,
+"it": [
+"",
+""
+],
+"fr": [
+"<small style='font-size:64px;letter-spacing:6px'>@212qobiya</small>",
+""
+]
+}
+]
+}
