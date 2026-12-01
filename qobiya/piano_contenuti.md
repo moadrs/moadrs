@@ -34,3 +34,10 @@ Ritmo: 2 video + 3 post a settimana, IG 19:00 / TikTok 19:30. Rispettare limite 
 ## Già programmati in Buffer
 - 16/12 mre_quand_it_music (IG auto + TT promemoria) · 18/12 ep02_fr_music (IG)
 - Post TikTok 1–6 (1/12–11/12, 19:30) con mockup veri · 12/12 mre_quand_fr (IG+TT) · 14/12 ep02_it (IG+TT)
+
+## Nuovi disegni da testare (prima di produrre)
+- design/hchouma_retro_4500x5400.png — حشومة HCHOUMA con babbuccia (balgha) che vola → scenetta "La mamma e la balgha" + voto
+- design/khoya_retro_4500x5400.png — خويا KHOYA "From Casa to Milano"
+- Video di voto: "Nuova felpa: HCHOUMA o KHOYA? Scrivilo nei commenti" (usa il disegno su sfondo scuro finché non c'è il mockup con schiena vuota; dire che è un'anteprima del disegno)
+- Si producono solo i disegni con più commenti/DROP.
+- Richiesto all'utente: mockup Printful con solo logo davanti e schiena vuota (per comporre i nuovi disegni).
