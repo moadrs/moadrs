@@ -1,0 +1,116 @@
+{
+"label": "QOBIYA · EP. 02",
+"slides": [
+{
+"bg": "zelred",
+"it": [
+"Questa frase<br>la dicono <b>tutti</b><br>i marocchini 👇",
+"Questa frase la dicono tutti i marocchini."
+],
+"fr": [
+"Cette phrase,<br><b>tous</b> les Marocains<br>la disent 👇",
+"Cette phrase, tous les Marocains la disent."
+]
+},
+{
+"bg": "zel",
+"it": [
+"Come nasce<br>una felpa <b>Qobiya</b>",
+"Episodio due. Come nasce una felpa قبية."
+],
+"fr": [
+"Comment naît<br>un sweat <b>Qobiya</b>",
+"Épisode deux. Comment naît un sweat قبية."
+]
+},
+{
+"bg": "zel",
+"it": [
+"Prima: una frase<br>che diciamo <b>tutti.</b>",
+"Prima: una frase che diciamo tutti."
+],
+"fr": [
+"D'abord : une phrase<br>qu'on dit <b>tous.</b>",
+"D'abord : une phrase qu'on dit tous."
+]
+},
+{
+"bg": "zelred",
+"it": [
+"<span class='ar' style='font-size:210px'>ماشي مشكل</span>",
+"ماشي مشكل"
+],
+"fr": [
+"<span class='ar' style='font-size:210px'>ماشي مشكل</span>",
+"ماشي مشكل"
+]
+},
+{
+"bg": "mmdesign",
+"it": [
+"Poi le lettere.<br><small>Latino e arabo, insieme.</small>",
+"Poi le lettere. Latino e arabo, insieme."
+],
+"fr": [
+"Ensuite les lettres.<br><small>Latin et arabe, ensemble.</small>",
+"Ensuite les lettres. Latin et arabe, ensemble."
+]
+},
+{
+"bg": "frontfull",
+"it": [
+"Logo davanti.",
+"Poi la felpa. Oversize, nera. Logo davanti."
+],
+"fr": [
+"Logo devant.",
+"Puis le sweat. Oversize, noir. Logo devant."
+]
+},
+{
+"bg": "backfull",
+"it": [
+"Frase dietro.",
+"E la frase dietro."
+],
+"fr": [
+"La phrase derrière.",
+"Et la phrase derrière."
+]
+},
+{
+"bg": "zel",
+"it": [
+"Niente magazzino.<br>Niente rischi.<br><b>Prima chiedo a voi.</b>",
+"Niente magazzino. Niente rischi. Prima chiedo a voi."
+],
+"fr": [
+"Pas de stock.<br>Pas de risque.<br><b>Je vous demande d'abord.</b>",
+"Pas de stock. Pas de risque. Je vous demande d'abord."
+]
+},
+{
+"bg": "trio",
+"it": [
+"Quale prendi?",
+"Quale prendi? ماشي مشكل، Atay Club o Safi?"
+],
+"fr": [
+"Tu prends lequel ?",
+"Tu prends lequel ? ماشي مشكل، Atay Club ou Safi ?"
+]
+},
+{
+"bg": "redbg",
+"red": true,
+"it": [
+"Scrivi <b style='font-size:150px'>DROP</b><br>in DM<br><small>→ lista d'attesa · 45 € invece di 55 €</small>",
+"Scrivi DROP in DM per entrare nella lista."
+],
+"fr": [
+"Écris <b style='font-size:150px'>DROP</b><br>en DM<br><small>→ liste d'attente · 45 € au lieu de 55 €</small>",
+"Écris DROP en DM pour rejoindre la liste."
+]
+}
+]
+}
