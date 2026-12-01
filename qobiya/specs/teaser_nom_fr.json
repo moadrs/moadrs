@@ -1,0 +1,78 @@
+{
+"label": "",
+"tag": {
+"it": "",
+"fr": "?"
+},
+"slides": [
+{
+"bg": "dark",
+"it": [
+"",
+""
+],
+"fr": [
+"Un <b>nom.</b>",
+"Un nom."
+]
+},
+{
+"bg": "dark",
+"it": [
+"",
+""
+],
+"fr": [
+"Un seul mot.<br>En <b>darija.</b>",
+"Un seul mot. En darija."
+]
+},
+{
+"bg": "zelred",
+"hold": 2.0,
+"it": [
+"",
+""
+],
+"fr": [
+"LOGO",
+""
+]
+},
+{
+"bg": "dark",
+"it": [
+"",
+""
+],
+"fr": [
+"Tu sais ce que<br>ça veut <b>dire</b> ?",
+"Tu sais ce que ça veut dire ?"
+]
+},
+{
+"bg": "redbg",
+"red": true,
+"it": [
+"",
+""
+],
+"fr": [
+"Dis-le<br>en <b>commentaire</b> 👇",
+"Dis-le en commentaire."
+]
+},
+{
+"bg": "dark",
+"hold": 2.0,
+"it": [
+"",
+""
+],
+"fr": [
+"<b style='font-size:150px'>BIENTÔT.</b><br><small style='letter-spacing:6px'>@212qobiya</small>",
+""
+]
+}
+]
+}
