@@ -23,3 +23,8 @@
 - `QOBIYA_kit_lancio.md` didascalie, calendario, risposte pronte
 - `tools/make_video.py specs/<x>.json <it|fr> social/<out>.mp4` crea nuovi video (stile + voce + mockup veri)
 - Musica: tutti i video usano la versione *_music.mp4 (base originale ElevenLabs in tools/music, mix con tools/add_music.sh)
+
+## Mockup nuovi disegni senza Printful
+`python3 tools/compose_mockup.py design/<nome>_retro_4500x5400.png <nome>` → `mockup/<nome>_back_flat.png` e `_back_model.png`
+(usa blank_back_flat/model, felpa nera con retro vuoto; posizione calibrata su mm_back, verificata con mmtest).
+Felpa bianca (white_*): il "QOBIYA" crema del logo sparisce → servono versioni con testo scuro per colori chiari.
