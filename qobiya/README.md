@@ -22,3 +22,4 @@
 - `tools/make_ep.py <voice_id> <it|fr> <out.mp4>` rigenera l'Ep.01 (richiede Playwright + ffmpeg)
 - `QOBIYA_kit_lancio.md` didascalie, calendario, risposte pronte
 - `tools/make_video.py specs/<x>.json <it|fr> social/<out>.mp4` crea nuovi video (stile + voce + mockup veri)
+- Musica: tutti i video usano la versione *_music.mp4 (base originale ElevenLabs in tools/music, mix con tools/add_music.sh)

@@ -20,17 +20,17 @@ Ritmo: 2 video + 3 post a settimana, IG 19:00 / TikTok 19:30. Rispettare limite 
 
 ## Da programmare
 (il controllo giornaliero li programma quando c'è posto in Buffer; IG 19:00 come reel con isAiGenerated true, TikTok 19:30 con isAiGenerated true; URL https://huggingface.co/datasets/Moadrs/qobiya-media/resolve/main/<file>; thumbnailOffset 1000)
-- 16/12 · mre_quand_it.mp4 · "I marocchini all'estero quando tornano al bled 😭 Valigia 30 kg, dogana 6 ore, la zia… e tu: ماشي مشكل. Tagga un amico 👇 📩 Scrivi DROP in DM (45 € invece di 55 €) #mre #bled #darija #marocchini #qobiya"
-- 18/12 · ep02_fr.mp4 · "Ép. 2 — Comment naît un sweat Qobiya : une phrase qu'on dit tous, lettres latines et arabes, sweat oversize noir. Pas de stock : je vous demande d'abord. Tu prends lequel ? 📩 Écris DROP en DM (45 € au lieu de 55 €) #qobiya #darija #streetwear #maroc #mre"
+- 16/12 · mre_quand_it_music.mp4 · "I marocchini all'estero quando tornano al bled 😭 Valigia 30 kg, dogana 6 ore, la zia… e tu: ماشي مشكل. Tagga un amico 👇 📩 Scrivi DROP in DM (45 € invece di 55 €) #mre #bled #darija #marocchini #qobiya"
+- 18/12 · ep02_fr_music.mp4 · "Ép. 2 — Comment naît un sweat Qobiya : une phrase qu'on dit tous, lettres latines et arabes, sweat oversize noir. Pas de stock : je vous demande d'abord. Tu prends lequel ? 📩 Écris DROP en DM (45 € au lieu de 55 €) #qobiya #darija #streetwear #maroc #mre"
 
 
-- 20/12 · moul_taxi_fr.mp4 · "Quand t'es au bled et t'as besoin d'un taxi 🚕😭 « ماشي طريقي »… Nouveau design MOUL TAXI : tu le veux ? Écris TAXI en commentaire 👇 📩 DROP en DM pour la liste · IT: quando torni al bled e ti serve un taxi #taxi #bled #mre #darija #maroc #casablanca #qobiya #humour"
-- 22/12 · moul_taxi_it.mp4 · "Quando torni al bled e ti serve un taxi 🚕😭 « ماشي طريقي »… Nuovo disegno MOUL TAXI: lo vuoi? Scrivi TAXI nei commenti 👇 📩 DROP in DM per la lista #taxi #bled #mre #darija #marocchini #qobiya"
+- 20/12 · moul_taxi_fr_music.mp4 · "Quand t'es au bled et t'as besoin d'un taxi 🚕😭 « ماشي طريقي »… Nouveau design MOUL TAXI : tu le veux ? Écris TAXI en commentaire 👇 📩 DROP en DM pour la liste · IT: quando torni al bled e ti serve un taxi #taxi #bled #mre #darija #maroc #casablanca #qobiya #humour"
+- 22/12 · moul_taxi_it_music.mp4 · "Quando torni al bled e ti serve un taxi 🚕😭 « ماشي طريقي »… Nuovo disegno MOUL TAXI: lo vuoi? Scrivi TAXI nei commenti 👇 📩 DROP in DM per la lista #taxi #bled #mre #darija #marocchini #qobiya"
 
-- 24/12 · atay_zia_fr.mp4 · "Quand ta tante te propose « juste un verre » 🍵😅 بلا أتاي ما كاينش. Écris ATAY en commentaire 👇 📩 DROP en DM pour la liste · IT: quando la zia ti offre « solo un bicchiere » #atay #thémarocain #mre #darija #maroc #qobiya #humour"
-- 26/12 · safi_souk_fr.mp4 · "Négocier au souk 😂 200… 50… 150… 70… صافي، خودها. Un mot pour tout régler. Écris SAFI en commentaire 👇 📩 DROP en DM · IT: contrattare al souk #souk #maroc #darija #mre #qobiya #humour"
-- 28/12 · atay_zia_it.mp4 · "Quando la zia ti offre « solo un bicchiere » 🍵😅 بلا أتاي ما كاينش. Scrivi ATAY nei commenti 👇 📩 DROP in DM per la lista #atay #marocchini #mre #darija #qobiya"
-- 30/12 · safi_souk_it.mp4 · "Contrattare al souk 😂 200… 50… 150… 70… صافي، خودها. Scrivi SAFI nei commenti 👇 📩 DROP in DM #souk #marocchini #darija #mre #qobiya"
+- 24/12 · atay_zia_fr_music.mp4 · "Quand ta tante te propose « juste un verre » 🍵😅 بلا أتاي ما كاينش. Écris ATAY en commentaire 👇 📩 DROP en DM pour la liste · IT: quando la zia ti offre « solo un bicchiere » #atay #thémarocain #mre #darija #maroc #qobiya #humour"
+- 26/12 · safi_souk_fr_music.mp4 · "Négocier au souk 😂 200… 50… 150… 70… صافي، خودها. Un mot pour tout régler. Écris SAFI en commentaire 👇 📩 DROP en DM · IT: contrattare al souk #souk #maroc #darija #mre #qobiya #humour"
+- 28/12 · atay_zia_it_music.mp4 · "Quando la zia ti offre « solo un bicchiere » 🍵😅 بلا أتاي ما كاينش. Scrivi ATAY nei commenti 👇 📩 DROP in DM per la lista #atay #marocchini #mre #darija #qobiya"
+- 30/12 · safi_souk_it_music.mp4 · "Contrattare al souk 😂 200… 50… 150… 70… صافي، خودها. Scrivi SAFI nei commenti 👇 📩 DROP in DM #souk #marocchini #darija #mre #qobiya"
 
 ## Già programmati in Buffer
 - Post TikTok 1–6 (1/12–11/12, 19:30) con mockup veri · 12/12 mre_quand_fr (IG+TT) · 14/12 ep02_it (IG+TT)
