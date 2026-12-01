@@ -1,0 +1,18 @@
+# Sfida 10K follower in 60 giorni (1 dic 2026 → 30 gen 2027)
+
+Obiettivo: 10.000 follower totali (Instagram @212qobiya + TikTok @212qobiya), organico, 0 €.
+
+| Tappa | Data | Obiettivo |
+|---|---|---|
+| Giorno 15 | 16/12 | 300 |
+| Giorno 30 | 31/12 | 1.500 |
+| Giorno 45 | 15/01 | 5.000 |
+| Giorno 60 | 30/01 | 10.000 |
+
+Strategia: 1 video al giorno su TikTok, 4–5 a settimana su Instagram; serie "Au bled 🇲🇦" (scenette in darija, hook nel primo secondo); #MachiMochkilChallenge; fare di più di ciò che funziona (guardare tempo medio di visione e follower guadagnati).
+Utente: solo DROP in DM (5 min/giorno). Tutto il resto automatico.
+
+## Contatore (aggiornato ogni sera)
+| Data | IG follower | TikTok follower | Totale | Note |
+|---|---|---|---|---|
+| 01/12 | 2 | ? | 2 | partenza |
