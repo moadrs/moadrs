@@ -20,8 +20,7 @@ Ritmo: 2 video + 3 post a settimana, IG 19:00 / TikTok 19:30. Rispettare limite 
 
 ## Da programmare
 (il controllo giornaliero li programma quando c'è posto in Buffer; IG 19:00 come reel con isAiGenerated true, TikTok 19:30 con isAiGenerated true; URL https://huggingface.co/datasets/Moadrs/qobiya-media/resolve/main/<file>; thumbnailOffset 1000)
-- 16/12 · mre_quand_it_music.mp4 · "I marocchini all'estero quando tornano al bled 😭 Valigia 30 kg, dogana 6 ore, la zia… e tu: ماشي مشكل. Tagga un amico 👇 📩 Scrivi DROP in DM (45 € invece di 55 €) #mre #bled #darija #marocchini #qobiya"
-- 18/12 · ep02_fr_music.mp4 · "Ép. 2 — Comment naît un sweat Qobiya : une phrase qu'on dit tous, lettres latines et arabes, sweat oversize noir. Pas de stock : je vous demande d'abord. Tu prends lequel ? 📩 Écris DROP en DM (45 € au lieu de 55 €) #qobiya #darija #streetwear #maroc #mre"
+- 18/12 · ep02_fr_music.mp4 · "Ép. 2 — Comment naît un sweat Qobiya : une phrase qu'on dit tous, lettres latines et arabes, sweat oversize noir. Pas de stock : je vous demande d'abord. Tu prends lequel ? 📩 Écris DROP en DM (45 € au lieu de 55 €) #qobiya #darija #streetwear #maroc #mre"  [IG già programmato; manca TikTok]
 
 
 - 20/12 · moul_taxi_fr_music.mp4 · "Quand t'es au bled et t'as besoin d'un taxi 🚕😭 « ماشي طريقي »… Nouveau design MOUL TAXI : tu le veux ? Écris TAXI en commentaire 👇 📩 DROP en DM pour la liste · IT: quando torni al bled e ti serve un taxi #taxi #bled #mre #darija #maroc #casablanca #qobiya #humour"
@@ -33,4 +32,5 @@ Ritmo: 2 video + 3 post a settimana, IG 19:00 / TikTok 19:30. Rispettare limite 
 - 30/12 · safi_souk_it_music.mp4 · "Contrattare al souk 😂 200… 50… 150… 70… صافي، خودها. Scrivi SAFI nei commenti 👇 📩 DROP in DM #souk #marocchini #darija #mre #qobiya"
 
 ## Già programmati in Buffer
+- 16/12 mre_quand_it_music (IG auto + TT promemoria) · 18/12 ep02_fr_music (IG)
 - Post TikTok 1–6 (1/12–11/12, 19:30) con mockup veri · 12/12 mre_quand_fr (IG+TT) · 14/12 ep02_it (IG+TT)
