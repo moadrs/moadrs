@@ -44,7 +44,7 @@ I will design a modern responsive website or landing page for your business
 | Messa online | – | ✅ | ✅ |
 | Revisioni | 2 | 3 | Illimitate |
 | Consegna | 3 giorni | 5 giorni | 7 giorni |
-| **Prezzo** | **$45** | **$95** | **$190** |
+| **Prezzo** | **$80** (minimo Fiverr in questa categoria) | **$95** | **$190** |
 
 **Extra:** consegna veloce (+$20), pagina in più (+$20), testi scritti da noi (+$15), seconda lingua (+$25).
 
