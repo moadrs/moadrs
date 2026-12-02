@@ -22,6 +22,11 @@ body{background:#555;font-family:'Space Grotesk',sans-serif}
 .kicker{font-weight:700;letter-spacing:.45em;font-size:18px;color:var(--grey)}
 .h{font-family:'Anton';line-height:.95;text-transform:uppercase}
 .price{font-family:'Anton';color:var(--red)}
+
+.q{position:relative;display:inline-flex;flex-direction:column;align-items:center;line-height:1}
+.q .lat{font-family:'InterBI';font-style:italic;font-weight:900;letter-spacing:-.035em;position:relative;z-index:1}
+.q .ar{font-family:'Aref Ruqaa';font-weight:700;color:var(--red);position:absolute;z-index:2;left:50%;top:50%;transform:translate(-48%,-50%);white-space:nowrap;line-height:1}
+.q .sub{font-family:'InterBI';font-style:italic;font-weight:900;letter-spacing:.32em;margin-top:3.1em;padding-left:.32em}
 </style></head>
 <body>
 
@@ -40,30 +45,13 @@ body{background:#555;font-family:'Space Grotesk',sans-serif}
 </template>
 
 <!-- 1. Logo principale chiaro -->
-<div class="frame white center" id="logo_light" style="width:2000px;height:900px">
-  <div class="wm" style="font-size:330px">
-    <span class="lat">RAISS</span>
-    <span class="ar" style="font-size:300px;left:180px;top:-30px">رايس</span>
-  </div>
-  <div class="wm"><span class="sub" style="font-size:78px;margin-top:40px;padding-left:.62em">GRAPHIQUE</span></div>
-</div>
-
+<div class="frame white center" id="logo_light" style="width:2000px;height:900px"><div class="q" style="font-size:300px;color:#121212"><span class="top" style="position:relative"><span class="lat">RAISS</span><span class="ar" style="font-size:1.75em">رايس</span></span><span class="sub" style="font-size:.2em">GRAPHIQUE</span></div></div>
 <!-- 2. Logo principale scuro -->
-<div class="frame dark center" id="logo_dark" style="width:2000px;height:900px">
-  <div class="wm" style="font-size:330px">
-    <span class="lat">RAISS</span>
-    <span class="ar" style="font-size:300px;left:180px;top:-30px">رايس</span>
-  </div>
-  <div class="wm"><span class="sub" style="font-size:78px;margin-top:40px;padding-left:.62em">GRAPHIQUE</span></div>
-</div>
-
-<!-- 3. Foto profilo (monogramma) -->
-<div class="frame dark center" id="pfp" style="width:1080px;height:1080px;border-radius:0">
-  <div style="position:absolute;inset:40px;border:10px solid var(--red);border-radius:50%"></div>
-  <div class="mono" style="width:640px;margin-top:-60px;--rf:#fff"></div>
-  <div style="font-family:'Anton';font-size:96px;letter-spacing:.08em;color:#fff;margin-top:-10px;transform:skewX(-10deg)">GRAPHIQUE</div>
-</div>
-
+<div class="frame dark center" id="logo_dark" style="width:2000px;height:900px"><div class="q" style="font-size:300px;color:var(--cream)"><span class="top" style="position:relative"><span class="lat">RAISS</span><span class="ar" style="font-size:1.75em">رايس</span></span><span class="sub" style="font-size:.2em">GRAPHIQUE</span></div></div>
+<!-- 2b. Logo crema -->
+<div class="frame light center" id="logo_cream" style="width:2000px;height:900px"><div class="q" style="font-size:300px;color:#121212"><span class="top" style="position:relative"><span class="lat">RAISS</span><span class="ar" style="font-size:1.75em">رايس</span></span><span class="sub" style="font-size:.2em">GRAPHIQUE</span></div></div>
+<!-- 3. Foto profilo -->
+<div class="frame dark center" id="pfp" style="width:1080px;height:1080px"><div class="q" style="font-size:250px;color:var(--cream)"><span class="top" style="position:relative"><span class="lat">RAISS</span><span class="ar" style="font-size:1.75em">رايس</span></span><span class="sub" style="font-size:.2em">GRAPHIQUE</span></div></div>
 <!-- 4. Cover gig: SITI WEB -->
 <div class="frame dark" id="gig_web" style="width:1280px;height:769px">
   <div class="redbar" style="top:0"></div><div class="redbar" style="bottom:0"></div>
