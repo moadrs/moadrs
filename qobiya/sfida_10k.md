@@ -16,3 +16,4 @@ Utente: solo DROP in DM (5 min/giorno). Tutto il resto automatico.
 | Data | IG follower | TikTok follower | Totale | Note |
 |---|---|---|---|---|
 | 01/12 | 2 | ? | 2 | partenza |
+| 02/12 | 8 | ? (0 views) | 8 | IG: teaser story 131 views/52 reach (migliore), Ep01 IT 47 views, 8,6 s medi. TikTok 0 views → test caricamento manuale taxi FR |

@@ -26,12 +26,13 @@ Ritmo: 2 video + 3 post a settimana, IG 19:00 / TikTok 19:30. Rispettare limite 
 
 - 22/12 · moul_taxi_it_music.mp4 · "Quando torni al bled e ti serve un taxi 🚕😭 « ماشي طريقي »… Nuovo disegno MOUL TAXI: lo vuoi? Scrivi TAXI nei commenti 👇 📩 DROP in DM per la lista #taxi #bled #mre #darija #marocchini #qobiya"
 
-- 24/12 · atay_zia_fr_music.mp4 · "Quand ta tante te propose « juste un verre » 🍵😅 بلا أتاي ما كاينش. Écris ATAY en commentaire 👇 📩 DROP en DM pour la liste · IT: quando la zia ti offre « solo un bicchiere » #atay #thémarocain #mre #darija #maroc #qobiya #humour"
+- 24/12 · atay_zia_fr_music.mp4 · [TikTok già programmato 04/12; manca IG] · "Quand ta tante te propose « juste un verre » 🍵😅 بلا أتاي ما كاينش. Écris ATAY en commentaire 👇 📩 DROP en DM pour la liste · IT: quando la zia ti offre « solo un bicchiere » #atay #thémarocain #mre #darija #maroc #qobiya #humour"
 - 26/12 · safi_souk_fr_music.mp4 · "Négocier au souk 😂 200… 50… 150… 70… صافي، خودها. Un mot pour tout régler. Écris SAFI en commentaire 👇 📩 DROP en DM · IT: contrattare al souk #souk #maroc #darija #mre #qobiya #humour"
 - 28/12 · atay_zia_it_music.mp4 · "Quando la zia ti offre « solo un bicchiere » 🍵😅 بلا أتاي ما كاينش. Scrivi ATAY nei commenti 👇 📩 DROP in DM per la lista #atay #marocchini #mre #darija #qobiya"
 - 30/12 · safi_souk_it_music.mp4 · "Contrattare al souk 😂 200… 50… 150… 70… صافي، خودها. Scrivi SAFI nei commenti 👇 📩 DROP in DM #souk #marocchini #darija #mre #qobiya"
 
 ## Già programmati in Buffer
+- 02/12 TT moul_taxi_fr (promemoria, caricamento manuale) · 04/12 TT atay_zia_fr · 20/12 IG moul_taxi_fr
 - 16/12 mre_quand_it_music (IG auto + TT promemoria) · 18/12 ep02_fr_music (IG)
 - Post TikTok 1–6 (1/12–11/12, 19:30) con mockup veri · 12/12 mre_quand_fr (IG+TT) · 14/12 ep02_it (IG+TT)
 
