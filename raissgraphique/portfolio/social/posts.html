@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../tools/fonts/fonts.css">
+<style>
+:root{--blush:#F3DCD4;--rose:#C9877A;--plum:#4A2C3A;--cream:#FBF4EE;--gold:#B8935A;--ink:#2A1F24}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#888;font-family:'Space Grotesk',sans-serif;display:flex;flex-wrap:wrap;gap:20px;padding:20px}
+.post{width:1080px;height:1350px;position:relative;overflow:hidden;color:var(--plum)}
+.serif{font-family:'DM Serif Display',serif;font-weight:400}
+.it{font-family:'DM Serif Display',serif;font-style:italic}
+.brand{position:absolute;left:0;right:0;bottom:64px;text-align:center;font-family:'DM Serif Display';font-size:34px;letter-spacing:.02em}
+.brand small{display:block;font-family:'Space Grotesk';font-size:16px;letter-spacing:.4em;margin-top:6px;font-weight:600}
+.top{position:absolute;left:80px;right:80px;top:70px;display:flex;justify-content:space-between;font-size:20px;font-weight:600;letter-spacing:.3em}
+.arch{position:absolute;border-radius:999px 999px 0 0}
+.circle{position:absolute;border-radius:50%}
+.leaf{position:absolute}
+</style></head><body>
+
+<svg width="0" height="0" style="position:absolute"><defs>
+ <symbol id="branch" viewBox="0 0 120 300"><path d="M60 300 C60 200 58 120 62 10" stroke="currentColor" stroke-width="3" fill="none"/>
+  <g fill="none" stroke="currentColor" stroke-width="3">
+   <path d="M61 250c-30-6-46-26-48-48 24 4 42 22 48 48z"/><path d="M60 210c28-8 42-30 42-52-22 6-38 26-42 52z"/>
+   <path d="M61 160c-26-6-40-24-42-44 22 4 36 20 42 44z"/><path d="M61 118c24-8 36-26 36-46-20 6-32 22-36 46z"/>
+   <path d="M62 70c-20-6-30-20-32-36 18 4 28 16 32 36z"/></g></symbol>
+ <symbol id="spark" viewBox="0 0 40 40"><path d="M20 0C22 14 26 18 40 20 26 22 22 26 20 40 18 26 14 22 0 20 14 18 18 14 20 0z" fill="currentColor"/></symbol>
+</defs></svg>
+
+<!-- 1. Benvenuta -->
+<div class="post" id="p1" style="background:var(--blush)">
+  <div class="top"><span>STUDIO LÙMINA</span><span>01</span></div>
+  <div class="arch" style="left:190px;right:190px;top:220px;bottom:300px;background:var(--cream)"></div>
+  <svg class="leaf" style="left:120px;bottom:250px;width:160px;height:400px;color:var(--rose)"><use href="#branch"/></svg>
+  <svg class="leaf" style="right:120px;top:180px;width:60px;height:60px;color:var(--gold)"><use href="#spark"/></svg>
+  <div style="position:absolute;left:0;right:0;top:420px;text-align:center">
+    <div style="font-size:22px;font-weight:600;letter-spacing:.35em">BEAUTY & SKIN</div>
+    <div class="serif" style="font-size:132px;line-height:.98;margin-top:30px">Benvenuta<br>nella tua<br><span class="it" style="color:var(--rose)">luce.</span></div>
+  </div>
+  <div class="brand">Lùmina<small>VIA DEI FIORI 8</small></div>
+</div>
+
+<!-- 2. Promo -->
+<div class="post" id="p2" style="background:var(--plum);color:var(--cream)">
+  <div class="top"><span>PRIMA VISITA</span><span>02</span></div>
+  <div class="circle" style="width:760px;height:760px;left:160px;top:230px;background:var(--rose)"></div>
+  <div class="circle" style="width:760px;height:760px;left:160px;top:230px;border:2px solid var(--gold);transform:translate(26px,-26px)"></div>
+  <div style="position:absolute;left:0;right:0;top:390px;text-align:center;color:var(--cream)">
+    <div class="serif" style="font-size:300px;line-height:.85">-20<span style="font-size:160px">%</span></div>
+    <div class="it" style="font-size:66px;margin-top:20px">sulla tua prima<br>pulizia viso</div>
+  </div>
+  <div style="position:absolute;left:0;right:0;bottom:150px;text-align:center"><span style="display:inline-block;border:2px solid var(--cream);border-radius:999px;padding:16px 40px;font-size:24px;font-weight:600;letter-spacing:.2em">PRENOTA ENTRO IL 31/12</span></div>
+  <div class="brand" style="bottom:56px;font-size:28px">Lùmina</div>
+</div>
+
+<!-- 3. Carosello cover -->
+<div class="post" id="p3" style="background:var(--cream)">
+  <div class="top"><span>SKIN TIPS</span><span>1 / 6</span></div>
+  <div class="serif" style="position:absolute;left:80px;top:200px;font-size:520px;line-height:.8;color:var(--blush)">5</div>
+  <div style="position:absolute;left:80px;right:80px;top:470px">
+    <div class="serif" style="font-size:118px;line-height:1">errori che<br><span class="it" style="color:var(--rose)">rovinano</span><br>la tua pelle</div>
+    <div style="font-size:30px;margin-top:40px;max-width:640px;line-height:1.4;color:#7a5f69">Il terzo lo fanno quasi tutte. Salva il post per non dimenticarlo.</div>
+  </div>
+  <div style="position:absolute;right:80px;bottom:80px;display:flex;align-items:center;gap:20px;font-size:26px;font-weight:600;letter-spacing:.2em">SCORRI <span style="width:90px;height:90px;border-radius:50%;background:var(--plum);color:var(--cream);display:grid;place-items:center;font-size:40px">→</span></div>
+  <div style="position:absolute;left:80px;bottom:100px" class="serif"><span style="font-size:34px">Lùmina</span></div>
+</div>
+
+<!-- 4. Listino -->
+<div class="post" id="p4" style="background:var(--blush)">
+  <div class="top"><span>LISTINO</span><span>04</span></div>
+  <div style="position:absolute;left:80px;right:80px;top:170px;bottom:170px;background:var(--cream);border-radius:40px;padding:70px 70px">
+    <div class="serif" style="font-size:92px;line-height:1">I nostri <span class="it" style="color:var(--rose)">rituali</span></div>
+    <div id="list" style="margin-top:50px"></div>
+  </div>
+  <div class="brand" style="bottom:70px">Lùmina</div>
+</div>
+
+<!-- 5. Recensione -->
+<div class="post" id="p5" style="background:var(--rose);color:var(--cream)">
+  <div class="top"><span>LE VOSTRE PAROLE</span><span>05</span></div>
+  <div class="serif" style="position:absolute;left:70px;top:150px;font-size:400px;line-height:1;color:var(--blush);opacity:.6">“</div>
+  <div style="position:absolute;left:100px;right:100px;top:430px">
+    <div class="serif" style="font-size:84px;line-height:1.1">La mia pelle non è mai stata così <span class="it" style="color:var(--plum)">luminosa.</span> Mi sono sentita coccolata dall'inizio alla fine.</div>
+    <div style="margin-top:56px;display:flex;align-items:center;gap:24px">
+      <div class="circle" style="position:static;width:90px;height:90px;background:var(--blush);color:var(--plum);display:grid;place-items:center;font-family:'DM Serif Display';font-size:40px">C</div>
+      <div><div style="font-size:30px;font-weight:600">Chiara, 34 anni</div><div style="font-size:30px;letter-spacing:6px;color:var(--plum)">★★★★★</div></div>
+    </div>
+  </div>
+  <div class="brand" style="bottom:70px">Lùmina</div>
+</div>
+
+<!-- 6. Prenota -->
+<div class="post" id="p6" style="background:var(--plum);color:var(--cream)">
+  <div class="top"><span>AGENDA</span><span>06</span></div>
+  <svg class="leaf" style="right:40px;top:700px;width:180px;height:440px;color:var(--rose);opacity:.35"><use href="#branch"/></svg>
+  <div style="position:absolute;left:80px;right:80px;top:220px">
+    <div class="serif" style="font-size:136px;line-height:.95">Prenota il<br>tuo <span class="it" style="color:var(--blush)">momento.</span></div>
+    <div style="font-size:30px;margin-top:30px;opacity:.85">Ultimi posti liberi questa settimana:</div>
+    <div id="slots" style="display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px"></div>
+  </div>
+  <div style="position:absolute;left:80px;right:80px;bottom:130px;background:var(--blush);color:var(--plum);border-radius:999px;padding:30px;text-align:center;font-size:30px;font-weight:600;letter-spacing:.12em">SCRIVICI IN DM "LUCE" ✦</div>
+  <div class="brand" style="bottom:50px;font-size:26px">Lùmina</div>
+</div>
+
+<script>
+const L=[['Pulizia viso profonda','60 min','€55'],['Trattamento illuminante','45 min','€65'],['Laminazione ciglia','50 min','€45'],['Manicure semipermanente','45 min','€30'],['Massaggio rilassante','50 min','€60']];
+document.getElementById('list').innerHTML=L.map(([n,t,p])=>`<div style="display:flex;align-items:baseline;gap:18px;padding:24px 0;border-bottom:2px dotted #e2c6bc"><div style="flex:1"><div class="serif" style="font-size:44px">${n}</div><div style="font-size:22px;color:#9a7f88;margin-top:4px;letter-spacing:.1em">${t}</div></div><div class="serif" style="font-size:52px;color:var(--rose)">${p}</div></div>`).join('');
+const S=[['MAR','10:30'],['MER','15:00'],['GIO','11:00'],['GIO','17:30'],['VEN','09:30'],['SAB','12:00']];
+document.getElementById('slots').innerHTML=S.map(([d,h],i)=>`<div style="border:2px solid ${i==1?'var(--blush)':'#ffffff40'};background:${i==1?'var(--blush)':'transparent'};color:${i==1?'var(--plum)':'inherit'};border-radius:24px;padding:26px;text-align:center"><div style="font-size:22px;letter-spacing:.25em;font-weight:600">${d}</div><div class="serif" style="font-size:56px;margin-top:6px">${h}</div></div>`).join('');
+</script>
+</body></html>

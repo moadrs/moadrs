@@ -155,8 +155,11 @@ I will be your social media manager and create a monthly content plan
 ---
 
 ## Prossimi passi
-1. ☐ Portfolio: 1 sito di esempio, 1 set di post social, 1 piano contenuti
-2. ☑ Immagini di copertina dei 3 gig (1280×769 px) → `brand/gig_*.png` (rigenerabili con `node tools/render.js`)
-3. ☐ Creare account venditore Fiverr (lo fai tu: identità e pagamenti)
-4. ☐ Caricare i gig insieme (computer collegato)
+1. ☑ Portfolio
+   - Sito pizzeria Forno Ventuno → `portfolio/pizzeria/` · galleria: `brand/gig_web_portfolio1.png`
+   - 6 post Instagram Studio Lùmina → `portfolio/social/post_1..6.png` · galleria: `brand/gig_social_portfolio1.png`
+   - Piano contenuti PDF → `portfolio/piano/piano_contenuti_lumina.pdf` · galleria: `brand/gig_manager_portfolio1.png`
+2. ☑ Copertine dei 3 gig → `brand/gig_web.png`, `brand/gig_social.png`, `brand/gig_manager.png`
+3. ☐ Creare account venditore Fiverr (identità e pagamenti: li fai tu)
+4. ☐ Caricare i gig insieme (computer collegato). Galleria di ogni gig: 1ª immagine = copertina, 2ª = portfolio, (gig social: aggiungi anche 2–3 post singoli)
 5. ☐ Dopo 5–10 recensioni → alzare i prezzi del 20–30%

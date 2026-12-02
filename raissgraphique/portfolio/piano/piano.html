@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../tools/fonts/fonts.css">
+<style>
+@page{size:A4 landscape;margin:0}
+:root{--blush:#F3DCD4;--rose:#C9877A;--plum:#4A2C3A;--cream:#FBF4EE;--gold:#B8935A;--muted:#8a717a}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Space Grotesk',sans-serif;color:var(--plum);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:297mm;height:210mm;position:relative;overflow:hidden;page-break-after:always;padding:16mm 18mm;background:var(--cream)}
+.serif{font-family:'DM Serif Display',serif;font-weight:400}
+.it{font-family:'DM Serif Display',serif;font-style:italic;color:var(--rose)}
+.eyebrow{font-size:9pt;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--muted)}
+.foot{position:absolute;left:18mm;right:18mm;bottom:9mm;display:flex;justify-content:space-between;font-size:8pt;color:var(--muted);letter-spacing:.15em}
+h2{font-family:'DM Serif Display';font-weight:400;font-size:30pt;line-height:1}
+.card{background:#fff;border:1px solid #eedad2;border-radius:5mm;padding:6mm}
+.pill{display:inline-block;font-size:7.5pt;font-weight:700;letter-spacing:.1em;border-radius:99px;padding:1mm 3mm;color:#fff}
+.P{background:var(--plum)}.R{background:var(--rose)}.S{background:var(--gold)}.C{background:#7d9a83}
+</style></head><body>
+
+<!-- PAGINA 1: copertina + strategia -->
+<div class="page" style="display:grid;grid-template-columns:1fr 1.25fr;gap:14mm;padding:0">
+  <div style="background:var(--plum);color:var(--cream);padding:18mm;position:relative;overflow:hidden">
+    <div class="eyebrow" style="color:var(--blush)">Piano contenuti · Instagram</div>
+    <div class="serif" style="font-size:52pt;line-height:.95;margin-top:16mm">Studio<br><span class="it" style="color:var(--blush)">Lùmina</span></div>
+    <div style="font-size:13pt;margin-top:8mm;opacity:.85">Dicembre 2026</div>
+    <div style="position:absolute;left:18mm;bottom:18mm;font-size:9pt;opacity:.7;letter-spacing:.15em">PREPARATO DA RAISSGRAPHIQUE</div>
+    <div style="position:absolute;right:-30mm;bottom:-30mm;width:110mm;height:110mm;border-radius:50%;background:var(--rose);opacity:.5"></div>
+  </div>
+  <div style="padding:18mm 18mm 18mm 0">
+    <div class="eyebrow">Strategia del mese</div>
+    <h2 style="margin-top:4mm">Obiettivo: <span class="it">+30 prenotazioni</span></h2>
+    <p style="margin-top:5mm;font-size:10.5pt;line-height:1.55;color:#6a5560">Dicembre è il mese dei regali e degli eventi. Puntiamo su promo prima visita, gift card natalizie e contenuti educativi per far salvare e condividere i post.</p>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:4mm;margin-top:7mm">
+      <div class="card"><div class="serif" style="font-size:24pt">13</div><div style="font-size:9pt;color:var(--muted)">post nel feed</div></div>
+      <div class="card"><div class="serif" style="font-size:24pt">8</div><div style="font-size:9pt;color:var(--muted)">reel</div></div>
+      <div class="card"><div class="serif" style="font-size:24pt">20</div><div style="font-size:9pt;color:var(--muted)">storie</div></div>
+      <div class="card"><div class="serif" style="font-size:24pt">19:00</div><div style="font-size:9pt;color:var(--muted)">orario migliore</div></div>
+    </div>
+    <div class="eyebrow" style="margin-top:8mm">Pilastri dei contenuti</div>
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:3mm;margin-top:3mm;font-size:9pt">
+      <div><span class="pill P">PROMO</span><p style="margin-top:2mm;color:#6a5560">Offerte e gift card</p></div>
+      <div><span class="pill R">TIPS</span><p style="margin-top:2mm;color:#6a5560">Consigli skincare da salvare</p></div>
+      <div><span class="pill S">FIDUCIA</span><p style="margin-top:2mm;color:#6a5560">Recensioni e prima/dopo</p></div>
+      <div><span class="pill C">DIETRO LE QUINTE</span><p style="margin-top:2mm;color:#6a5560">Il team e lo studio</p></div>
+    </div>
+  </div>
+</div>
+
+<!-- PAGINA 2: calendario -->
+<div class="page">
+  <div style="display:flex;justify-content:space-between;align-items:end">
+    <div><div class="eyebrow">Calendario</div><h2 style="margin-top:3mm">Dicembre <span class="it">2026</span></h2></div>
+    <div style="display:flex;gap:3mm"><span class="pill P">PROMO</span><span class="pill R">TIPS</span><span class="pill S">FIDUCIA</span><span class="pill C">DIETRO LE QUINTE</span></div>
+  </div>
+  <div id="cal" style="display:grid;grid-template-columns:repeat(7,1fr);gap:2mm;margin-top:6mm"></div>
+  <div class="foot"><span>STUDIO LÙMINA · PIANO CONTENUTI</span><span>RAISSGRAPHIQUE</span></div>
+</div>
+
+<!-- PAGINA 3: didascalie -->
+<div class="page">
+  <div class="eyebrow">Esempi di didascalie</div><h2 style="margin-top:3mm">Pronte da <span class="it">pubblicare</span></h2>
+  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:5mm;margin-top:7mm">
+    <div class="card"><span class="pill P">PROMO · 2 DIC</span>
+      <p style="margin-top:4mm;font-size:9.5pt;line-height:1.55">Prima volta da noi? ✨<br>-20% sulla tua prima pulizia viso, solo fino al 31 dicembre.<br><br>Pelle pulita, luminosa e pronta per le feste.<br>👉 Scrivici "LUCE" in DM per prenotare.</p>
+      <p style="margin-top:4mm;font-size:8.5pt;color:var(--rose)">#puliziaviso #skincare #centroestetico #beautyroutine #glowskin</p></div>
+    <div class="card"><span class="pill R">TIPS · 5 DIC</span>
+      <p style="margin-top:4mm;font-size:9.5pt;line-height:1.55">5 errori che rovinano la tua pelle (il terzo lo fanno quasi tutte) 👇<br><br>1. Struccarsi solo con le salviette<br>2. Saltare la crema solare d'inverno<br>3. Lavare il viso con acqua troppo calda<br>…<br><br>💾 Salva il post e mandalo a un'amica.</p>
+      <p style="margin-top:4mm;font-size:8.5pt;color:var(--rose)">#skincaretips #pelleperfetta #consiglibeauty #skincareroutine</p></div>
+    <div class="card"><span class="pill S">FIDUCIA · 10 DIC</span>
+      <p style="margin-top:4mm;font-size:9.5pt;line-height:1.55">"La mia pelle non è mai stata così luminosa." 🤍<br><br>Grazie Chiara per queste parole! Leggere le vostre recensioni è il regalo più bello.<br><br>Sei stata da noi? Lasciaci un commento qui sotto 👇</p>
+      <p style="margin-top:4mm;font-size:8.5pt;color:var(--rose)">#recensioni #clientifelici #centroestetico #beautysalon</p></div>
+  </div>
+  <div class="card" style="margin-top:5mm;display:flex;gap:8mm;align-items:center;background:var(--blush);border:0">
+    <div class="serif" style="font-size:20pt;white-space:nowrap">Report di fine mese</div>
+    <p style="font-size:9.5pt;color:#6a5560">A fine dicembre: follower guadagnati, copertura, post migliori, prenotazioni arrivate da Instagram e 3 consigli concreti per gennaio.</p>
+  </div>
+  <div class="foot"><span>STUDIO LÙMINA · PIANO CONTENUTI</span><span>RAISSGRAPHIQUE</span></div>
+</div>
+
+<script>
+const T={1:['C','Presentazione team'],2:['P','-20% prima visita'],3:['R','Reel: routine sera'],5:['R','Carosello 5 errori'],7:['S','Prima / dopo viso'],9:['C','Reel: lo studio'],10:['S','Recensione Chiara'],12:['P','Gift card Natale'],14:['R','Reel: laminazione'],16:['R','Pelle e freddo'],17:['P','Listino rituali'],19:['S','Prima / dopo ciglia'],21:['P','Ultimi posti Natale'],23:['C','Reel: auguri team'],24:['P','Gift card last minute'],27:['R','Skincare post feste'],29:['S','Il vostro 2026'],31:['P','Promo gennaio']};
+const cal=document.getElementById('cal');
+['LUN','MAR','MER','GIO','VEN','SAB','DOM'].forEach(d=>cal.insertAdjacentHTML('beforeend',`<div style="font-size:8pt;font-weight:700;letter-spacing:.2em;color:#8a717a;padding-left:1mm">${d}</div>`));
+const col={P:'#4A2C3A',R:'#C9877A',S:'#B8935A',C:'#7d9a83'};
+// 1 dicembre 2026 = martedì
+for(let i=0;i<35;i++){const d=i;const on=d>=1&&d<=31;const t=T[d];
+ cal.insertAdjacentHTML('beforeend',`<div style="height:24mm;border-radius:3mm;padding:2mm 2.5mm;background:${on?(t?col[t[0]]:'#fff'):'transparent'};border:${on&&!t?'1px solid #eedad2':'0'};color:${t?'#fff':'#b59ea6'}"><div style="font-family:'DM Serif Display';font-size:13pt">${on?d:''}</div>${t?`<div style="font-size:7.5pt;line-height:1.25;margin-top:1.5mm;font-weight:600">${t[1]}</div>`:''}</div>`)}
+</script>
+</body></html>
