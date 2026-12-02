@@ -19,11 +19,11 @@ Ritmo: 2 video + 3 post a settimana, IG 19:00 / TikTok 19:30. Rispettare limite 
 - Post: Dizionario #4 · Countdown Drop 01 · Se ≥100 iscritti: annuncio campione felpa
 
 ## Da programmare
+> 02/12: TikTok a 0 views. Moul Taxi FR spostato al 02/12 (al posto della 3ª copia di Ep01). Su TikTok NON ripubblicare Ep01 (già uscito 2 volte). Preferire video nuovi; le foto statiche rendono poco su TikTok.
 (il controllo giornaliero li programma quando c'è posto in Buffer; IG 19:00 come reel con isAiGenerated true, TikTok 19:30 con isAiGenerated true; URL https://huggingface.co/datasets/Moadrs/qobiya-media/resolve/main/<file>; thumbnailOffset 1000)
 - 18/12 · ep02_fr_music.mp4 · "Ép. 2 — Comment naît un sweat Qobiya : une phrase qu'on dit tous, lettres latines et arabes, sweat oversize noir. Pas de stock : je vous demande d'abord. Tu prends lequel ? 📩 Écris DROP en DM (45 € au lieu de 55 €) #qobiya #darija #streetwear #maroc #mre"  [IG già programmato; manca TikTok]
 
 
-- 20/12 · moul_taxi_fr_music.mp4 · "Quand t'es au bled et t'as besoin d'un taxi 🚕😭 « ماشي طريقي »… Nouveau design MOUL TAXI : tu le veux ? Écris TAXI en commentaire 👇 📩 DROP en DM pour la liste · IT: quando torni al bled e ti serve un taxi #taxi #bled #mre #darija #maroc #casablanca #qobiya #humour"
 - 22/12 · moul_taxi_it_music.mp4 · "Quando torni al bled e ti serve un taxi 🚕😭 « ماشي طريقي »… Nuovo disegno MOUL TAXI: lo vuoi? Scrivi TAXI nei commenti 👇 📩 DROP in DM per la lista #taxi #bled #mre #darija #marocchini #qobiya"
 
 - 24/12 · atay_zia_fr_music.mp4 · "Quand ta tante te propose « juste un verre » 🍵😅 بلا أتاي ما كاينش. Écris ATAY en commentaire 👇 📩 DROP en DM pour la liste · IT: quando la zia ti offre « solo un bicchiere » #atay #thémarocain #mre #darija #maroc #qobiya #humour"
