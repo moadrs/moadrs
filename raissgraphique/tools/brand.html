@@ -1,0 +1,148 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+:root{--ink:#121212;--ink2:#1c1c1c;--red:#E1262A;--cream:#F3EADB;--white:#fff;--grey:#8a8a8a}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#555;font-family:'Space Grotesk',sans-serif}
+.frame{position:relative;overflow:hidden;margin:20px}
+.dark{background:var(--ink);color:var(--cream)}
+.light{background:var(--cream);color:var(--ink)}
+.white{background:#fff;color:var(--ink)}
+.center{display:flex;flex-direction:column;align-items:center;justify-content:center}
+
+/* wordmark */
+.wm{position:relative;display:inline-block;line-height:1}
+.wm .lat{font-family:'Anton';letter-spacing:.01em;position:relative;z-index:1}
+.wm .ar{font-family:'Aref Ruqaa';font-weight:700;color:var(--red);position:absolute;z-index:2;mix-blend-mode:normal;white-space:nowrap}
+.wm .sub{display:block;font-family:'Space Grotesk';font-weight:700;letter-spacing:.62em;text-align:center}
+
+.redbar{position:absolute;left:0;right:0;height:8px;background:var(--red)}
+.tag{display:inline-block;border:2px solid var(--red);border-radius:8px;padding:6px 16px;font-weight:700;letter-spacing:.08em;font-size:20px;color:var(--white)}
+.kicker{font-weight:700;letter-spacing:.45em;font-size:18px;color:var(--grey)}
+.h{font-family:'Anton';line-height:.95;text-transform:uppercase}
+.price{font-family:'Anton';color:var(--red)}
+</style></head>
+<body>
+
+<!-- ============ MONOGRAMMA ============ -->
+<template id="mono">
+<svg viewBox="-122 -12 240 150" xmlns="http://www.w3.org/2000/svg">
+  <g transform="skewX(-14)">
+    <!-- G rossa, angolare -->
+    <path transform="translate(118 0)" fill="var(--red)" fill-rule="evenodd" d="M-6 0 H-60 L-84 24 V96 L-60 120 H-6 V58 H-46 V78 H-26 V100 H-56 L-62 94 V26 L-56 20 H-6 Z"/>
+    <!-- barra velocità -->
+    <path fill="var(--red)" d="M-6 -8 H40 L36 -2 H-10 Z" opacity="0"/>
+    <!-- R -->
+    <path transform="translate(-90 0)" class="rfill" fill-rule="evenodd" d="M6 0 H82 L106 24 V44 L84 66 L110 120 H84 L60 70 H28 V120 H6 Z M28 20 H76 L84 28 V40 L76 50 H28 Z"/>
+  </g>
+</svg>
+</template>
+
+<!-- 1. Logo principale chiaro -->
+<div class="frame white center" id="logo_light" style="width:2000px;height:900px">
+  <div class="wm" style="font-size:330px">
+    <span class="lat">RAISS</span>
+    <span class="ar" style="font-size:300px;left:180px;top:-30px">رايس</span>
+  </div>
+  <div class="wm"><span class="sub" style="font-size:78px;margin-top:40px;padding-left:.62em">GRAPHIQUE</span></div>
+</div>
+
+<!-- 2. Logo principale scuro -->
+<div class="frame dark center" id="logo_dark" style="width:2000px;height:900px">
+  <div class="wm" style="font-size:330px">
+    <span class="lat">RAISS</span>
+    <span class="ar" style="font-size:300px;left:180px;top:-30px">رايس</span>
+  </div>
+  <div class="wm"><span class="sub" style="font-size:78px;margin-top:40px;padding-left:.62em">GRAPHIQUE</span></div>
+</div>
+
+<!-- 3. Foto profilo (monogramma) -->
+<div class="frame dark center" id="pfp" style="width:1080px;height:1080px;border-radius:0">
+  <div style="position:absolute;inset:40px;border:10px solid var(--red);border-radius:50%"></div>
+  <div class="mono" style="width:640px;margin-top:-60px;--rf:#fff"></div>
+  <div style="font-family:'Anton';font-size:96px;letter-spacing:.08em;color:#fff;margin-top:-10px;transform:skewX(-10deg)">GRAPHIQUE</div>
+</div>
+
+<!-- 4. Cover gig: SITI WEB -->
+<div class="frame dark" id="gig_web" style="width:1280px;height:769px">
+  <div class="redbar" style="top:0"></div><div class="redbar" style="bottom:0"></div>
+  <div style="position:absolute;left:70px;top:70px;width:560px">
+    <div class="kicker">RAISSGRAPHIQUE · 01</div>
+    <div class="h" style="font-size:118px;margin-top:26px;color:#fff">Modern<br><span style="color:var(--red)">websites</span></div>
+    <div style="font-size:30px;margin-top:26px;line-height:1.3;color:var(--cream)">Landing pages &amp; business sites<br>that look great on every screen.</div>
+    <div style="margin-top:34px;display:flex;gap:12px;flex-wrap:wrap">
+      <span class="tag">📱 RESPONSIVE</span><span class="tag">⚡ FAST</span><span class="tag">🔍 SEO</span>
+    </div>
+  </div>
+  <!-- browser mock -->
+  <div style="position:absolute;right:60px;top:110px;width:540px;height:400px;background:#fff;border-radius:16px;box-shadow:0 30px 80px rgba(0,0,0,.6);overflow:hidden;transform:rotate(3deg)">
+    <div style="height:38px;background:#e9e9e9;display:flex;align-items:center;gap:8px;padding-left:16px">
+      <i style="width:12px;height:12px;border-radius:50%;background:#ff5f57"></i><i style="width:12px;height:12px;border-radius:50%;background:#febc2e"></i><i style="width:12px;height:12px;border-radius:50%;background:#28c840"></i>
+      <span style="margin-left:14px;background:#fff;border-radius:6px;font-size:13px;padding:3px 40px;color:#777">yourbusiness.com</span>
+    </div>
+    <div style="background:var(--ink);height:210px;padding:30px 34px;color:#fff">
+      <div style="display:flex;justify-content:space-between;font-size:13px;letter-spacing:.15em;color:#bbb"><b style="color:#fff">BRAND</b><span>HOME · MENU · CONTACT</span></div>
+      <div class="h" style="font-size:52px;margin-top:26px">Your business<br><span style="color:var(--red)">online.</span></div>
+      <div style="display:inline-block;margin-top:14px;background:var(--red);font-weight:700;font-size:14px;padding:8px 18px;border-radius:6px">BOOK NOW</div>
+    </div>
+    <div style="display:flex;gap:14px;padding:20px 34px">
+      <div style="flex:1;height:110px;background:#f1ebe0;border-radius:10px"></div>
+      <div style="flex:1;height:110px;background:#f1ebe0;border-radius:10px"></div>
+      <div style="flex:1;height:110px;background:#f1ebe0;border-radius:10px"></div>
+    </div>
+  </div>
+  <!-- phone mock -->
+  <div style="position:absolute;right:520px;top:360px;width:170px;height:330px;background:var(--ink2);border:6px solid #333;border-radius:26px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.7);transform:rotate(-6deg)">
+    <div style="background:var(--ink);height:160px;padding:22px 14px;color:#fff"><div class="h" style="font-size:28px">Your<br>business<br><span style="color:var(--red)">online.</span></div></div>
+    <div style="padding:10px"><div style="height:60px;background:#f1ebe0;border-radius:8px;margin-bottom:8px"></div><div style="height:60px;background:#f1ebe0;border-radius:8px"></div></div>
+  </div>
+  <div style="position:absolute;right:70px;bottom:50px;text-align:right"><span style="font-size:22px;color:var(--grey);font-weight:700;letter-spacing:.2em">FROM </span><span class="price" style="font-size:72px">$45</span></div>
+</div>
+
+<!-- 5. Cover gig: GRAFICA SOCIAL -->
+<div class="frame dark" id="gig_social" style="width:1280px;height:769px">
+  <div class="redbar" style="top:0"></div><div class="redbar" style="bottom:0"></div>
+  <div style="position:absolute;left:70px;top:70px;width:520px">
+    <div class="kicker">RAISSGRAPHIQUE · 02</div>
+    <div class="h" style="font-size:100px;margin-top:26px;color:#fff">Social<br><span style="color:var(--red)">media design</span></div>
+    <div style="font-size:30px;margin-top:26px;line-height:1.3;color:var(--cream)">Posts, carousels &amp; stories<br>that stop the scroll.</div>
+    <div style="margin-top:34px;display:flex;gap:12px;flex-wrap:wrap"><span class="tag">INSTAGRAM</span><span class="tag">FACEBOOK</span><span class="tag">TIKTOK</span></div>
+  </div>
+  <div style="position:absolute;right:60px;top:80px;display:grid;grid-template-columns:repeat(3,180px);gap:14px;transform:rotate(-4deg)">
+    <div class="center" style="height:225px;background:var(--red);color:#fff;border-radius:10px"><div class="h" style="font-size:54px;text-align:center">-30%<br><span style="font-size:24px">TODAY ONLY</span></div></div>
+    <div class="center" style="height:225px;background:var(--cream);color:var(--ink);border-radius:10px"><div class="h" style="font-size:40px;text-align:center">NEW<br><span style="color:var(--red)">MENU</span></div></div>
+    <div class="center" style="height:225px;background:#222;color:#fff;border-radius:10px;border:2px solid #333"><div style="font-family:'Aref Ruqaa';font-weight:700;font-size:64px;color:var(--red)">مرحبا</div><div style="font-weight:700;letter-spacing:.2em;font-size:13px">BIENVENUE</div></div>
+    <div class="center" style="height:225px;background:#fff;color:var(--ink);border-radius:10px"><div style="font-size:15px;font-weight:700;letter-spacing:.2em;color:var(--grey)">EVENT</div><div class="h" style="font-size:58px">SAT<br><span style="color:var(--red)">21:00</span></div></div>
+    <div class="center" style="height:225px;background:var(--ink2);color:#fff;border-radius:10px;border:2px solid var(--red)"><div class="h" style="font-size:36px;text-align:center">5 TIPS<br>TO…</div><div style="margin-top:10px;font-size:13px;letter-spacing:.2em;color:var(--grey)">SWIPE →</div></div>
+    <div class="center" style="height:225px;background:var(--red);color:#fff;border-radius:10px"><div style="font-size:60px">★★★</div><div class="h" style="font-size:30px">HAPPY CLIENTS</div></div>
+  </div>
+  <div style="position:absolute;right:70px;bottom:50px;text-align:right"><span style="font-size:22px;color:var(--grey);font-weight:700;letter-spacing:.2em">FROM </span><span class="price" style="font-size:72px">$15</span></div>
+</div>
+
+<!-- 6. Cover gig: GESTIONE SOCIAL -->
+<div class="frame dark" id="gig_manager" style="width:1280px;height:769px">
+  <div class="redbar" style="top:0"></div><div class="redbar" style="bottom:0"></div>
+  <div style="position:absolute;left:70px;top:70px;width:540px">
+    <div class="kicker">RAISSGRAPHIQUE · 03</div>
+    <div class="h" style="font-size:104px;margin-top:26px;color:#fff">Social<br><span style="color:var(--red)">manager</span></div>
+    <div style="font-size:30px;margin-top:26px;line-height:1.3;color:var(--cream)">Monthly plan, posts,<br>captions &amp; hashtags.</div>
+    <div style="margin-top:34px;display:flex;gap:12px;flex-wrap:wrap"><span class="tag">IT · EN · FR</span><span class="tag">📈 REPORT</span></div>
+  </div>
+  <div style="position:absolute;right:60px;top:90px;width:560px;background:#fff;color:var(--ink);border-radius:16px;padding:24px;box-shadow:0 30px 80px rgba(0,0,0,.6);transform:rotate(3deg)">
+    <div style="display:flex;justify-content:space-between;align-items:baseline"><div class="h" style="font-size:40px">December</div><div style="font-weight:700;font-size:14px;letter-spacing:.2em;color:var(--red)">CONTENT PLAN</div></div>
+    <div id="cal" style="display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin-top:16px"></div>
+  </div>
+  <div style="position:absolute;right:70px;bottom:50px;text-align:right"><span style="font-size:22px;color:var(--grey);font-weight:700;letter-spacing:.2em">FROM </span><span class="price" style="font-size:72px">$30</span></div>
+</div>
+
+<script>
+const mono=document.getElementById('mono').innerHTML;
+document.querySelectorAll('.mono').forEach(el=>{el.innerHTML=mono;el.querySelector('.rfill').setAttribute('fill',getComputedStyle(el).getPropertyValue('--rf').trim()||'#fff')});
+const cal=document.getElementById('cal');
+['M','T','W','T','F','S','S'].forEach(d=>cal.insertAdjacentHTML('beforeend',`<div style="text-align:center;font-weight:700;font-size:13px;color:#999">${d}</div>`));
+const posts={2:'POST',4:'REEL',6:'POST',9:'STORY',11:'POST',13:'REEL',16:'POST',18:'POST',20:'REEL',23:'STORY',25:'POST',27:'REEL',30:'POST'};
+for(let i=0;i<35;i++){const d=i+1;const p=posts[d];const on=d<=31;
+ cal.insertAdjacentHTML('beforeend',`<div style="height:58px;border-radius:6px;padding:5px;font-size:12px;font-weight:700;background:${p?(p=='REEL'?'#E1262A':'#121212'):'#f3eadb'};color:${p?'#fff':'#999'};opacity:${on?1:0}">${d}<div style="font-size:10px;margin-top:10px;letter-spacing:.08em">${p||''}</div></div>`)}
+</script>
+</body></html>

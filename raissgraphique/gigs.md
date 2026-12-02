@@ -156,7 +156,7 @@ I will be your social media manager and create a monthly content plan
 
 ## Prossimi passi
 1. ☐ Portfolio: 1 sito di esempio, 1 set di post social, 1 piano contenuti
-2. ☐ Immagini di copertina dei 3 gig (1280×769 px)
+2. ☑ Immagini di copertina dei 3 gig (1280×769 px) → `brand/gig_*.png` (rigenerabili con `node tools/render.js`)
 3. ☐ Creare account venditore Fiverr (lo fai tu: identità e pagamenti)
 4. ☐ Caricare i gig insieme (computer collegato)
 5. ☐ Dopo 5–10 recensioni → alzare i prezzi del 20–30%
