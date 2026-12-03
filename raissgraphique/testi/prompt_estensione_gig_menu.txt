@@ -1,0 +1,46 @@
+Crea un NUOVO gig sul mio account venditore Fiverr (Raissgraphique) con i dati qui sotto. NON aprire i messaggi dell'Inbox.
+Compila: Overview (titolo, categoria, tag), Pricing (3 pacchetti + extra), Description + FAQ se presenti, Requirements (domande all'ordine).
+Testi in inglese esattamente come scritti (le righe in italiano tra parentesi sono solo spiegazioni per te, traduci in inglese i nomi delle righe dei pacchetti).
+Se una categoria non esiste uguale, scegli la più simile e dimmelo.
+Alla pagina Gallery FERMATI e dimmi "carica le immagini": le carico io (gig_menu.png come prima, gig_menu_portfolio1.png come seconda).
+NON premere "Publish": quello lo faccio io.
+
+## GIG 4 – Menù per ristoranti
+
+**Titolo**
+I will design a modern restaurant menu for print and QR code
+
+**Categoria:** Graphics & Design → Print Design → Menu Design
+
+**Tag (5):** restaurant menu, menu design, food menu, qr code menu, cafe menu
+
+**Descrizione**
+> Want a menu that looks as good as your food? Raissgraphique designs clean, modern menus for restaurants, pizzerias, cafés, bars and food trucks.
+>
+> **What you get**
+> ✅ Unique menu design in your brand style
+> ✅ Print-ready PDF (A4, A3, trifold or custom size)
+> ✅ Mobile-friendly version for QR code menus
+> ✅ Easy to read, well organized categories and prices
+> ✅ Free font and color suggestions
+>
+> 🇮🇹 Parlo italiano! 🇬🇧 English and Italian spoken. Menus in Italian, English or French.
+>
+> Send me your menu text (even a photo of your old menu is fine) and your logo. Note: portfolio samples are concept projects.
+
+**Pacchetti**
+
+| | Basic | Standard | Premium |
+|---|---|---|---|
+| Nome | Single Page | Double Page | Full Menu |
+| Contenuto | 1 pagina | 2 pagine (fronte/retro) | Fino a 4 pagine + versione QR + post Instagram |
+| File stampa (PDF) | ✅ | ✅ | ✅ |
+| Versione QR / digitale | – | ✅ | ✅ |
+| Revisioni | 2 | 3 | 5 |
+| Consegna | 2 giorni | 3 giorni | 4 giorni |
+| **Prezzo** | **$20** | **$40** | **$75** |
+
+**Extra:** consegna 24h (+$10), traduzione in inglese (+$10), file sorgente (+$15).
+
+**Domande all'ordine:** testo del menù con prezzi (allegato o testo) · logo (allegato) · formato di stampa · lingua.
+

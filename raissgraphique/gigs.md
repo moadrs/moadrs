@@ -139,6 +139,126 @@ I will be your social media manager and create a monthly content plan
 
 ---
 
+## GIG 4 – Menù per ristoranti
+
+**Titolo**
+I will design a modern restaurant menu for print and QR code
+
+**Categoria:** Graphics & Design → Print Design → Menu Design
+
+**Tag (5):** restaurant menu, menu design, food menu, qr code menu, cafe menu
+
+**Descrizione**
+> Want a menu that looks as good as your food? Raissgraphique designs clean, modern menus for restaurants, pizzerias, cafés, bars and food trucks.
+>
+> **What you get**
+> ✅ Unique menu design in your brand style
+> ✅ Print-ready PDF (A4, A3, trifold or custom size)
+> ✅ Mobile-friendly version for QR code menus
+> ✅ Easy to read, well organized categories and prices
+> ✅ Free font and color suggestions
+>
+> 🇮🇹 Parlo italiano! 🇬🇧 English and Italian spoken. Menus in Italian, English or French.
+>
+> Send me your menu text (even a photo of your old menu is fine) and your logo. Note: portfolio samples are concept projects.
+
+**Pacchetti**
+
+| | Basic | Standard | Premium |
+|---|---|---|---|
+| Nome | Single Page | Double Page | Full Menu |
+| Contenuto | 1 pagina | 2 pagine (fronte/retro) | Fino a 4 pagine + versione QR + post Instagram |
+| File stampa (PDF) | ✅ | ✅ | ✅ |
+| Versione QR / digitale | – | ✅ | ✅ |
+| Revisioni | 2 | 3 | 5 |
+| Consegna | 2 giorni | 3 giorni | 4 giorni |
+| **Prezzo** | **$20** | **$40** | **$75** |
+
+**Extra:** consegna 24h (+$10), traduzione in inglese (+$10), file sorgente (+$15).
+
+**Domande all'ordine:** testo del menù con prezzi (allegato o testo) · logo (allegato) · formato di stampa · lingua.
+
+---
+
+## GIG 5 – Logo per barbieri e saloni
+
+**Titolo**
+I will design a bold logo for your barbershop or hair salon
+
+**Categoria:** Graphics & Design → Logo Design
+
+**Tag (5):** barber logo, barbershop logo, salon logo, hair salon logo, beauty logo
+
+**Descrizione**
+> Your barbershop or salon deserves a logo people remember. Raissgraphique designs bold, modern logos for barbers, hair salons, nail and beauty studios.
+>
+> **What you get**
+> ✅ Original logo concepts (no templates, no clip art)
+> ✅ Versions for light and dark backgrounds
+> ✅ Round version ready for your Instagram profile picture
+> ✅ High resolution PNG + transparent background
+> ✅ Vector files (SVG/PDF) in Standard and Premium
+>
+> 🇮🇹 Parlo italiano! 🇬🇧 English and Italian spoken.
+>
+> Tell me your shop name, your style (classic, street, luxury, minimal) and colors you like. Note: portfolio samples are concept projects.
+
+**Pacchetti**
+
+| | Basic | Standard | Premium |
+|---|---|---|---|
+| Nome | Starter Logo | Pro Logo | Brand Kit |
+| Proposte | 1 | 2 | 3 |
+| File | PNG trasparente | PNG + vettoriale (SVG/PDF) | PNG + vettoriale + icona Instagram + biglietto da visita |
+| Revisioni | 2 | 3 | Illimitate |
+| Consegna | 2 giorni | 3 giorni | 4 giorni |
+| **Prezzo** | **$25** | **$50** | **$95** |
+
+**Extra:** consegna 24h (+$10), proposta in più (+$10), insegna / mockup negozio (+$15).
+
+**Domande all'ordine:** nome del negozio · stile preferito · colori · logo attuale o esempi che ti piacciono (allegato).
+
+---
+
+## GIG 6 – Flyer e locandine
+
+**Titolo**
+I will design an eye catching flyer or poster for your event or business
+
+**Categoria:** Graphics & Design → Print Design → Flyer Design
+
+**Tag (5):** flyer design, event flyer, poster design, party flyer, promo flyer
+
+**Descrizione**
+> Need a flyer that people actually notice? Raissgraphique designs bold flyers and posters for events, parties, concerts, promos, grand openings and small businesses.
+>
+> **What you get**
+> ✅ Original, eye-catching design
+> ✅ Print-ready PDF (A4, A5 or custom size)
+> ✅ Instagram post / story version included in Standard and Premium
+> ✅ High resolution PNG/JPG
+>
+> 🇮🇹 Parlo italiano! 🇬🇧 English and Italian spoken.
+>
+> Send me your event details (title, date, place, text) and any logo or photo. Note: portfolio samples are concept projects.
+
+**Pacchetti**
+
+| | Basic | Standard | Premium |
+|---|---|---|---|
+| Nome | Single Side | Print + Social | Double Side Pro |
+| Contenuto | 1 lato | 1 lato + versione post e storia Instagram | Fronte/retro + post + storia |
+| File stampa (PDF) | ✅ | ✅ | ✅ |
+| Revisioni | 2 | 3 | 5 |
+| Consegna | 1 giorno | 2 giorni | 3 giorni |
+| **Prezzo** | **$10** | **$25** | **$45** |
+
+**Extra:** consegna in 12 ore (+$10), file sorgente (+$10), versione in un'altra lingua (+$5).
+
+**Domande all'ordine:** testo del flyer (titolo, data, luogo) · formato · logo/foto (allegato) · esempi che ti piacciono.
+
+---
+
 ## Profilo venditore
 
 **Nome visualizzato:** Raissgraphique
