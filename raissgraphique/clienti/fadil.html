@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../tools/fonts/fonts.css">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#777;font-family:'Space Grotesk',sans-serif;padding:20px;display:flex;flex-direction:column;gap:20px}
+.anton{font-family:'Anton',sans-serif;font-weight:400}
+.serif{font-family:'DM Serif Display',serif;font-style:italic}
+.wm{position:absolute;right:28px;bottom:22px;font-size:15px;font-weight:700;letter-spacing:.2em;opacity:.55}
+.post{width:1080px;height:1350px;position:relative;overflow:hidden}
+:root{--ink:#111111;--gold:#C9A25A;--cream:#F2EBDD}
+/* logo */
+.logo{display:flex;flex-direction:column;align-items:center;line-height:1}
+.logo .est{font-size:.13em;letter-spacing:.5em;font-weight:700;margin-left:.5em}
+.logo .name{font-family:'Anton';font-size:1em;letter-spacing:.04em;line-height:.95}
+.logo .bar{display:flex;align-items:center;gap:.12em;width:100%;margin-top:.08em}
+.logo .bar i{flex:1;height:.025em;background:currentColor}
+.logo .bar b{font-size:.15em;letter-spacing:.45em;font-weight:700;margin-left:.45em}
+</style></head><body>
+
+<svg width="0" height="0" style="position:absolute">
+ <symbol id="razor" viewBox="0 0 200 60">
+  <rect x="4" y="18" width="104" height="24" rx="4" fill="currentColor"/>
+  <rect x="104" y="24" width="8" height="12" fill="currentColor"/>
+  <path d="M112 26 L196 14 Q200 30 196 46 L112 34 Z" fill="currentColor" opacity=".55"/>
+  <circle cx="108" cy="30" r="5" fill="#111"/>
+ </symbol>
+ <symbol id="scissors" viewBox="0 0 100 100">
+  <circle cx="26" cy="74" r="14" fill="none" stroke="currentColor" stroke-width="7"/>
+  <circle cx="74" cy="74" r="14" fill="none" stroke="currentColor" stroke-width="7"/>
+  <path d="M34 63 L72 6 M66 63 L28 6" stroke="currentColor" stroke-width="7" stroke-linecap="round"/>
+ </symbol>
+</svg>
+
+<!-- ============ LOGO (scheda) ============ -->
+<div id="logo" style="width:1600px;height:900px;display:grid;grid-template-columns:1fr 1fr;position:relative">
+  <div style="background:var(--ink);color:var(--cream);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:40px">
+    <svg width="90" height="90" style="color:var(--gold)"><use href="#scissors"/></svg>
+    <div class="logo" style="font-size:190px"><div class="est" style="color:var(--gold)">BARBER SHOP</div><div class="name">FADIL</div><div class="bar" style="color:var(--gold)"><i></i><b>MONDOVÌ</b><i></i></div></div>
+  </div>
+  <div style="background:var(--cream);color:var(--ink);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:40px">
+    <div style="width:300px;height:300px;border-radius:50%;background:var(--ink);color:var(--cream);display:flex;flex-direction:column;align-items:center;justify-content:center;border:6px solid var(--gold);outline:2px solid var(--ink);outline-offset:8px">
+      <svg width="54" height="54" style="color:var(--gold)"><use href="#scissors"/></svg>
+      <div class="anton" style="font-size:96px;line-height:1;margin-top:6px">FADIL</div>
+      <div style="font-size:14px;letter-spacing:.4em;font-weight:700;color:var(--gold);margin-left:.4em">BARBER</div>
+    </div>
+    <div style="font-size:16px;letter-spacing:.3em;font-weight:700;opacity:.6">VERSIONE PROFILO INSTAGRAM</div>
+  </div>
+  <div class="wm" style="color:var(--ink)">BOZZA · RAISSGRAPHIQUE</div>
+</div>
+
+<!-- ============ POST 1: presentazione ============ -->
+<div class="post" id="f1" style="background:var(--ink);color:var(--cream)">
+  <div style="position:absolute;inset:50px;border:2px solid var(--gold)"></div>
+  <div style="position:absolute;top:130px;left:0;right:0;text-align:center;font-size:22px;letter-spacing:.5em;font-weight:700;color:var(--gold)">BENVENUTI DA</div>
+  <div style="position:absolute;top:260px;left:0;right:0;display:flex;justify-content:center">
+    <div class="logo" style="font-size:330px"><div class="est" style="color:var(--gold)">BARBER SHOP</div><div class="name">FADIL</div><div class="bar" style="color:var(--gold)"><i></i><b>MONDOVÌ</b><i></i></div></div>
+  </div>
+  <div class="serif" style="position:absolute;top:800px;left:0;right:0;text-align:center;font-size:64px">Taglio, barba e stile.</div>
+  <svg width="300" height="90" style="position:absolute;top:920px;left:390px;color:var(--gold)"><use href="#razor"/></svg>
+  <div style="position:absolute;bottom:130px;left:0;right:0;text-align:center;font-size:26px;letter-spacing:.2em;font-weight:600">VIA PRIMO ALPINI 4 · MONDOVÌ</div>
+  <div class="wm" style="color:var(--cream)">BOZZA · RAISSGRAPHIQUE</div>
+</div>
+
+<!-- ============ POST 2: servizi ============ -->
+<div class="post" id="f2" style="background:var(--cream);color:var(--ink)">
+  <div style="position:absolute;top:110px;left:90px;font-size:22px;letter-spacing:.45em;font-weight:700;color:#8a6b2e">FADIL BARBER</div>
+  <div class="anton" style="position:absolute;top:160px;left:84px;font-size:190px;line-height:.95">I NOSTRI<br>SERVIZI</div>
+  <div style="position:absolute;top:600px;left:90px;right:90px">
+    <div style="display:flex;justify-content:space-between;align-items:center;padding:34px 0;border-top:3px solid var(--ink)"><span class="anton" style="font-size:72px">TAGLIO</span><svg width="70" height="70" style="color:var(--gold)"><use href="#scissors"/></svg></div>
+    <div style="display:flex;justify-content:space-between;align-items:center;padding:34px 0;border-top:3px solid var(--ink)"><span class="anton" style="font-size:72px">BARBA</span><svg width="160" height="48" style="color:var(--gold)"><use href="#razor"/></svg></div>
+    <div style="display:flex;justify-content:space-between;align-items:center;padding:34px 0;border-top:3px solid var(--ink);border-bottom:3px solid var(--ink)"><span class="anton" style="font-size:72px">SFUMATURE</span><span class="serif" style="font-size:54px;color:#8a6b2e">fade</span></div>
+  </div>
+  <div style="position:absolute;bottom:110px;left:90px;right:90px;background:var(--ink);color:var(--cream);padding:30px 40px;display:flex;justify-content:space-between;align-items:center;font-size:30px;font-weight:600">
+    <span>Prenota su WhatsApp</span><span style="color:var(--gold)">→</span>
+  </div>
+  <div class="wm">BOZZA · RAISSGRAPHIQUE</div>
+</div>
+
+<!-- ============ POST 3: feste ============ -->
+<div class="post" id="f3" style="background:var(--gold);color:var(--ink)">
+  <div style="position:absolute;right:-160px;top:-200px;width:620px;height:620px;border-radius:50%;background:var(--ink)"></div>
+  <svg width="260" height="260" style="position:absolute;right:60px;top:60px;color:var(--gold)"><use href="#scissors"/></svg>
+  <div style="position:absolute;top:420px;left:90px;font-size:24px;letter-spacing:.45em;font-weight:700">DICEMBRE</div>
+  <div class="anton" style="position:absolute;top:470px;left:84px;font-size:180px;line-height:.92">PRONTO<br>PER LE<br>FESTE?</div>
+  <div class="serif" style="position:absolute;top:1020px;left:90px;font-size:56px">Prenota il tuo taglio in tempo.</div>
+  <div style="position:absolute;bottom:110px;left:90px;font-size:24px;letter-spacing:.25em;font-weight:700">FADIL BARBER · MONDOVÌ</div>
+  <div class="wm">BOZZA · RAISSGRAPHIQUE</div>
+</div>
+
+</body></html>
