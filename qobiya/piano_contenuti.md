@@ -19,7 +19,7 @@ Ritmo: 2 video + 3 post a settimana, IG 19:00 / TikTok 19:30. Rispettare limite 
 - Post: Dizionario #4 · Countdown Drop 01 · Se ≥100 iscritti: annuncio campione felpa
 
 ## Da programmare
-> 02/12: TikTok a 0 views. Moul Taxi FR spostato al 02/12 (al posto della 3ª copia di Ep01). Su TikTok NON ripubblicare Ep01 (già uscito 2 volte). Preferire video nuovi; le foto statiche rendono poco su TikTok.
+> 02/12: TikTok a 0 views da Buffer. Dal 03/12 caricamento manuale. Ep01 FR rimesso su TikTok il 05/12 (le copie da Buffer non le ha viste nessuno).
 (il controllo giornaliero li programma quando c'è posto in Buffer; IG 19:00 come reel con isAiGenerated true, TikTok 19:30 con isAiGenerated true; URL https://huggingface.co/datasets/Moadrs/qobiya-media/resolve/main/<file>; thumbnailOffset 1000)
 - 18/12 · ep02_fr_music.mp4 · "Ép. 2 — Comment naît un sweat Qobiya : une phrase qu'on dit tous, lettres latines et arabes, sweat oversize noir. Pas de stock : je vous demande d'abord. Tu prends lequel ? 📩 Écris DROP en DM (45 € au lieu de 55 €) #qobiya #darija #streetwear #maroc #mre"  [IG già programmato; manca TikTok]
 
@@ -32,7 +32,7 @@ Ritmo: 2 video + 3 post a settimana, IG 19:00 / TikTok 19:30. Rispettare limite 
 - 30/12 · safi_souk_it_music.mp4 · "Contrattare al souk 😂 200… 50… 150… 70… صافي، خودها. Scrivi SAFI nei commenti 👇 📩 DROP in DM #souk #marocchini #darija #mre #qobiya"
 
 ## Già programmati in Buffer
-> Dal 03/12 TikTok = promemoria (caricamento manuale), solo video. 03/12 TT atay_zia_fr · 04/12 TT safi_souk_fr.
+> Dal 03/12 TikTok = promemoria (caricamento manuale), solo video. 03/12 TT atay_zia_fr · 04/12 TT safi_souk_fr · 05/12 TT ep01_hook_fr.
 - 02/12 TT moul_taxi_fr (promemoria, caricamento manuale) · 04/12 TT atay_zia_fr · 20/12 IG moul_taxi_fr
 - 16/12 mre_quand_it_music (IG auto + TT promemoria) · 18/12 ep02_fr_music (IG)
 - Post TikTok 1–6 (1/12–11/12, 19:30) con mockup veri · 12/12 mre_quand_fr (IG+TT) · 14/12 ep02_it (IG+TT)
