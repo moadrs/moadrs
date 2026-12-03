@@ -70,3 +70,27 @@ Per voi che siete i primi clienti in zona faccio uno sconto del 20%, in cambio d
 ```
 Ciao, vi riscrivo solo per sapere se avete visto le bozze. Se ora non è il momento nessun problema, buon lavoro!
 ```
+
+---
+
+## 5. Osteria Vineria Il Torchio – Dogliani
+**Dove scrivere:** WhatsApp **366 436 5793**
+**Allega:** `torchio_sito.png`
+
+```
+Buongiorno! Sono Moad di Raissgraphique, faccio siti web per locali delle Langhe (sono di Farigliano).
+Ho visto che il vostro locale piace molto anche ai turisti, così vi ho preparato una bozza di home page in italiano e inglese, con il pulsante per prenotare un tavolo: ve la allego, è gratis e senza impegno.
+Se vi interessa ne parliamo, altrimenti tenetela come idea. Buon lavoro!
+```
+
+---
+
+## 6. New Creative – Mondovì
+**Dove scrivere:** Instagram (cerca "New Creative Mondovì"; prima controlla che sia il salone giusto)
+**Allega:** `newcreative_1.png`, `newcreative_2.png`, `newcreative_3.png`
+
+```
+Ciao! Sono Moad di Raissgraphique, creo grafiche Instagram per saloni della zona 🙂
+Vi ho preparato 3 post di prova per le feste con il vostro nome: ve li allego, sono un regalo senza impegno.
+Colori e testi si cambiano come volete. Se vi piacciono posso prepararvi i post di tutto il mese!
+```
