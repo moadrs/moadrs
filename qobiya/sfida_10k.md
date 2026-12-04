@@ -19,3 +19,4 @@ Utente: solo DROP in DM (5 min/giorno). Tutto il resto automatico.
 | 02/12 | 8 | ? (0 views) | 8 | IG: teaser story 131 views/52 reach (migliore), Ep01 IT 47 views, 8,6 s medi. TikTok 0 views → test caricamento manuale taxi FR |
 | 03/12 | 8 | ? | 8 | Taxi FR caricato a mano su TikTok: ~500 views (da Buffer erano 0) → TikTok passa a caricamento manuale con promemoria 19:22 |
 | 03/12 sera | 10 | ? (chiedere) | 10 | IG Ep01 FR: 70 views, 42 reach, 2 commenti, 6,4 s medi su 25 → video troppo lunghi. TikTok stasera atay FR a mano |
+| 04/12 | 10 | ? (chiedere) | 10 | IG MACHI MOCHKIL foto: 35 views, 6 like, 2 commenti. Ep01 FR: 89 views, 5,5 s medi. TikTok stasera souk FR a mano. 06/12 TikTok vuoto → lo riempie il lavoro della domenica |
