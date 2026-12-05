@@ -43,3 +43,9 @@ Ritmo: 2 video + 3 post a settimana, IG 19:00 / TikTok 19:30. Rispettare limite 
 - Video di voto: "Nuova felpa: HCHOUMA o KHOYA? Scrivilo nei commenti" (usa il disegno su sfondo scuro finché non c'è il mockup con schiena vuota; dire che è un'anteprima del disegno)
 - Si producono solo i disegni con più commenti/DROP.
 - Richiesto all'utente: mockup Printful con solo logo davanti e schiena vuota (per comporre i nuovi disegni).
+
+## Ispirazione: Club Maghreb (TikTok @clubmaghreb.de, visto 05/12)
+- Video top: frase identitaria/ironica stampata sul retro (es. "Eat couscous, drive Benz, marry Algerian" 124k; "Don't talk to me I have a Moroccan girlfriend" 10k; "Everything I love is illegal, expensive or Moroccan" 9,5k). La maggior parte dei video fa 500–1.000 views.
+- Formato: 5–10 s, persona di schiena che cammina/si gira, testo "POV: …" / "My biggest flex? I'm Moroccan", suono di tendenza, coppie. Felpe bianche/crema con scritta rossa o verde.
+- Da prendere (senza copiare frasi): video di 7–10 s "POV" con mockup modello di schiena + suono di tendenza; frasi corte e ironiche su famiglia/coppia/orgoglio; felpa crema.
+- Differenza Qobiya: darija in lettere arabe + latine, scenette del bled, voce.
