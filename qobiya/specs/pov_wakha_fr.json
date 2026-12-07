@@ -1,0 +1,45 @@
+{
+ "label": "QOBIYA · POV",
+ "tag": {
+  "it": "La felpa, in darija.",
+  "fr": "Le sweat, en darija."
+ },
+ "slides": [
+  {
+   "bg": "mkf:hchouma_dust_back_model.png",
+   "hold": 2.8,
+   "it": [
+    "",
+    ""
+   ],
+   "fr": [
+    "POV :<br>t'as dit « <span class='ar' style='font-size:140px'>واخا</span> »<br>à ta mère",
+    ""
+   ]
+  },
+  {
+   "bg": "mkf:hchouma_dust_back_model.png",
+   "hold": 2.6,
+   "it": [
+    "",
+    ""
+   ],
+   "fr": [
+    "… et t'as rien fait 😅<br><small>Elle arrive avec la balgha.</small>",
+    ""
+   ]
+  },
+  {
+   "bg": "dark",
+   "hold": 2.0,
+   "it": [
+    "LOGO",
+    ""
+   ],
+   "fr": [
+    "LOGO",
+    ""
+   ]
+  }
+ ]
+}

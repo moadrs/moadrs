@@ -49,3 +49,6 @@ Ritmo: 2 video + 3 post a settimana, IG 19:00 / TikTok 19:30. Rispettare limite 
 - Formato: 5–10 s, persona di schiena che cammina/si gira, testo "POV: …" / "My biggest flex? I'm Moroccan", suono di tendenza, coppie. Felpe bianche/crema con scritta rossa o verde.
 - Da prendere (senza copiare frasi): video di 7–10 s "POV" con mockup modello di schiena + suono di tendenza; frasi corte e ironiche su famiglia/coppia/orgoglio; felpa crema.
 - Differenza Qobiya: darija in lettere arabe + latine, scenette del bled, voce.
+
+- 08/12 TikTok 19:30 (promemoria): POV « واخا » (felpa crema HCHOUMA) — pov_wakha_fr_music.mp4
+- 10/12 TikTok 19:30 (promemoria): POV « غير دقيقة » (felpa nera MACHI MOCHKIL) — pov_minute_fr_music.mp4

@@ -41,8 +41,8 @@ const BG={
 };
 const r=document.getElementById('root');
 D.slides.forEach((s,i)=>{
- const b=document.createElement('div');b.className='bg';b.id='b'+i;b.innerHTML=BG[s.bg];r.appendChild(b);
- const up=['salon','souk','street','moultaxi','backfull','frontfull','frontfemale','couple','atayfull','safifull','mmdesign','atay','safi','trio'].includes(s.bg);
+ const b=document.createElement('div');b.className='bg';b.id='b'+i;b.innerHTML=s.bg.startsWith('mkf:')?mkf(s.bg.slice(4),760,1080):BG[s.bg];r.appendChild(b);
+ const up=['salon','souk','street','moultaxi','backfull','frontfull','frontfemale','couple','atayfull','safifull','mmdesign','atay','safi','trio'].includes(s.bg)||s.bg.startsWith('mkf:');
  const d=document.createElement('div');d.className='t'+(s.red?' onred':'')+(up?' upper':'')+(['street','salon','souk'].includes(s.bg)?' onstreet':'');d.id='t'+i;
  const inner=s.html==='LOGO'?`<img src="${D.design}/logo_centro_3000px.png" style="width:820px"><div style="font-size:60px;margin-top:40px">${s.tag||''}</div>`:s.html;
  const G=s.glasses?`<div style="position:absolute;left:620px;right:0;top:1535px;text-align:left">${Array.from({length:s.glasses},()=>`<svg width='56' height='90' viewBox='0 0 70 110' style='margin:0 3px'><path d='M8 10 L62 10 L54 104 L16 104 Z' fill='#d9822b' stroke='#F3E9D2' stroke-width='5'/><path d='M8 10 L62 10 L60 32 L10 32 Z' fill='#F3E9D2' opacity='.35'/></svg>`).join('')}</div>`:'';
