@@ -11,7 +11,7 @@ Dettagli tecnici: `README.md` · calendario: `piano_contenuti.md` · numeri: `sf
 - Iscritti finora: 0 clienti veri (+ anasmellouki = famiglia, non conta).
 
 ## Sfida 10K follower (1/12/2026 → 30/01/2027)
-Tappe: 300 il 16/12 · 1.500 il 31/12 · 5.000 il 15/01 · 10.000 il 30/01. Ultimo dato: IG 11 follower (05/12).
+Tappe: 300 il 16/12 · 1.500 il 31/12 · 5.000 il 15/01 · 10.000 il 30/01. Ultimo dato (07/12): IG 18 follower · TikTok 0 secondo Windsor (forse in ritardo), 7 video, 15 like.
 
 ## Pubblicazione
 - Buffer org `6ae2e847be07eebe37a030ac` (fuso Europe/Rome). Max 10 post programmati per canale.
@@ -24,13 +24,14 @@ Tappe: 300 il 16/12 · 1.500 il 31/12 · 5.000 il 15/01 · 10.000 il 30/01. Ulti
 - Scenette "Au bled" 10–15 s con voce (ElevenLabs voice `SAEgqEoKAhh3ITNMHbOP`, eleven_v4, darija in lettere arabe) + mockup veri.
 - POV 7–10 s senza voce: modello di schiena con la felpa, scritta ironica darija (arabo) + traduzione FR, poi logo (`specs/pov_*.json`).
 - Ispirazione Club Maghreb: SOLO idee di formato, mai copiare frasi o disegni.
+- Dati 07/12: TikTok manuale MOUL TAXI FR 565 views (migliore), ATAY FR 273, SAFI FR 76, Ep1 FR 73 (in calo). IG migliore "Qobiya è tornata" 334 views.
 - Strumenti: `tools/make_video.py`, `tools/add_music.sh`, `tools/compose_mockup.py`, `tools/dark_design.py`. Usare sempre le versioni `*_music.mp4`.
 
 ## Regole fisse (mai violare)
 - **MAI pubblicare o toccare @raisscustom** (Buffer canale `6ae2e93c2f1f5ed6480a8b87`, Windsor account `17841414174341954`). Qobiya su Windsor = `17841452436021567`.
 - Non spendere soldi. Non chiedere mai chiavi API o password in chat.
 - Niente faccia dell'utente. Niente stemma del Marocco.
-- Windsor: scrivere solo risposte a commenti genuini (`reply_to_comment`). I DM non si leggono: l'utente manda screenshot. TikTok non è raggiungibile dalla sandbox: chiedere screenshot.
+- Windsor: scrivere solo risposte a commenti genuini (`reply_to_comment`). I DM non si leggono: l'utente manda screenshot. TikTok: numeri e commenti si leggono da Windsor (`tiktok_organic`, account 212qobiya); DM TikTok → screenshot.
 - Commenti: risposta breve, lingua del commento + un tocco di darija, mai promettere date; per info → "scrivi DROP in DM".
 
 ## Attività automatiche (ogni volta in una sessione nuova che legge questo file)
