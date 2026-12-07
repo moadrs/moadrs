@@ -31,6 +31,12 @@ Ritmo: 2 video + 3 post a settimana, IG 19:00 / TikTok 19:30. Rispettare limite 
 - 28/12 · atay_zia_it_music.mp4 · [TikTok già 09/12; manca IG] · "Quando la zia ti offre « solo un bicchiere » 🍵😅 بلا أتاي ما كاينش. Scrivi ATAY nei commenti 👇 📩 DROP in DM per la lista #atay #marocchini #mre #darija #qobiya"
 - 30/12 · safi_souk_it_music.mp4 · [TikTok già 11/12; manca IG] · "Contrattare al souk 😂 200… 50… 150… 70… صافي، خودها. Scrivi SAFI nei commenti 👇 📩 DROP in DM #souk #marocchini #darija #mre #qobiya"
 
+## POV con voce (07/12) — da programmare quando c'è posto (max 10 per canale)
+Formato: 7–9 s, modello di schiena, battuta in darija (voce zia/driver) + commento FR (voce me) + "Écris drop en DM". isAiGenerated true. Specs `specs/pov_<x>_fr.json`, file `pov_<x>_fr_music.mp4` già su Hugging Face.
+- TT 17/12 pov_inchallah · TT 18/12 ep02_fr (manca) · TT 19/12 pov_safi · TT 20/12 pov_aji · TT 21/12 pov_khoya
+- IG 17/12 pov_smenti · IG 19/12 pov_douane · IG 22/12 pov_aji · IG 24/12 pov_khoya
+- Già programmati: TT 13/12 pov_smenti · TT 15/12 pov_douane · IG 13/12 pov_inchallah · IG 15/12 pov_safi
+
 ## Già programmati in Buffer
 > Dal 03/12 TikTok = promemoria (caricamento manuale), solo video. 03/12 TT atay_zia_fr · 04/12 TT safi_souk_fr · 05/12 TT ep01_hook_fr · 07/12 TT moul_taxi_it · 09/12 TT atay_zia_it · 11/12 TT safi_souk_it (al posto delle foto).
 - 02/12 TT moul_taxi_fr (promemoria, caricamento manuale) · 04/12 TT atay_zia_fr · 20/12 IG moul_taxi_fr
