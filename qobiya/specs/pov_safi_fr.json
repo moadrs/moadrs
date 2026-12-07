@@ -1,0 +1,46 @@
+{
+ "label": "QOBIYA · POV",
+ "tag": {
+  "it": "La felpa, in darija.",
+  "fr": "Le sweat, en darija."
+ },
+ "slides": [
+  {
+   "bg": "mkf:safi_dust_back_model.png",
+   "hold": 2.8,
+   "it": [
+    "",
+    ""
+   ],
+   "fr": [
+    "POV :<br>ta mère a dit<br>« <span class='ar' style='font-size:140px'>صافي</span> »",
+    "صافي! سالينا."
+   ],
+   "voice": "zia"
+  },
+  {
+   "bg": "mkf:safi_dust_back_model.png",
+   "hold": 2.6,
+   "it": [
+    "",
+    ""
+   ],
+   "fr": [
+    "La discussion est finie.<br><small>Même si t'avais raison 😅</small>",
+    "La discussion est finie. Même si t'avais raison."
+   ]
+  },
+  {
+   "bg": "dark",
+   "hold": 2.0,
+   "it": [
+    "LOGO",
+    ""
+   ],
+   "fr": [
+    "LOGO",
+    "Écris drop en DM pour la liste."
+   ]
+  }
+ ]
+}

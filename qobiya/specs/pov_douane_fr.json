@@ -1,0 +1,46 @@
+{
+ "label": "QOBIYA · POV",
+ "tag": {
+  "it": "La felpa, in darija.",
+  "fr": "Le sweat, en darija."
+ },
+ "slides": [
+  {
+   "bg": "mkf:moultaxi_dust_back_model.png",
+   "hold": 2.8,
+   "it": [
+    "",
+    ""
+   ],
+   "fr": [
+    "POV :<br>le tonton :<br>« <span class='ar' style='font-size:140px'>غير شي حويجة</span> »",
+    "غير شي حويجة صغيرة"
+   ],
+   "voice": "driver"
+  },
+  {
+   "bg": "mkf:moultaxi_dust_back_model.png",
+   "hold": 2.6,
+   "it": [
+    "",
+    ""
+   ],
+   "fr": [
+    "À la douane.<br>La valise : 32 kg 😭<br><small>Huile, msemen, olives…</small>",
+    "À la douane. La valise : trente-deux kilos."
+   ]
+  },
+  {
+   "bg": "dark",
+   "hold": 2.0,
+   "it": [
+    "LOGO",
+    ""
+   ],
+   "fr": [
+    "LOGO",
+    "Écris drop en DM pour la liste."
+   ]
+  }
+ ]
+}

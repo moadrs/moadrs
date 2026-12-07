@@ -1,0 +1,46 @@
+{
+ "label": "QOBIYA · POV",
+ "tag": {
+  "it": "La felpa, in darija.",
+  "fr": "Le sweat, en darija."
+ },
+ "slides": [
+  {
+   "bg": "mkf:mm_dust_back_model.png",
+   "hold": 2.8,
+   "it": [
+    "",
+    ""
+   ],
+   "fr": [
+    "POV :<br>la tata au bled :<br>« <span class='ar' style='font-size:140px'>سمنتي</span> »",
+    "مرحبا بيك! تبارك الله، سمنتي!"
+   ],
+   "voice": "zia"
+  },
+  {
+   "bg": "mkf:mm_dust_back_model.png",
+   "hold": 2.6,
+   "it": [
+    "",
+    ""
+   ],
+   "fr": [
+    "Bienvenue à la maison 😭<br><small>Toi : ماشي مشكل.</small>",
+    "Bienvenue à la maison."
+   ]
+  },
+  {
+   "bg": "dark",
+   "hold": 2.0,
+   "it": [
+    "LOGO",
+    ""
+   ],
+   "fr": [
+    "LOGO",
+    "Écris drop en DM pour la liste."
+   ]
+  }
+ ]
+}

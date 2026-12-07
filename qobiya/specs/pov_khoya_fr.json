@@ -1,0 +1,46 @@
+{
+ "label": "QOBIYA · POV",
+ "tag": {
+  "it": "La felpa, in darija.",
+  "fr": "Le sweat, en darija."
+ },
+ "slides": [
+  {
+   "bg": "mkf:khoya_back_model.png",
+   "hold": 2.8,
+   "it": [
+    "",
+    ""
+   ],
+   "fr": [
+    "POV :<br>un inconnu au bled<br>t'appelle<br>« <span class='ar' style='font-size:140px'>خويا</span> »",
+    "خويا! عافاك…"
+   ],
+   "voice": "driver"
+  },
+  {
+   "bg": "mkf:khoya_back_model.png",
+   "hold": 2.6,
+   "it": [
+    "",
+    ""
+   ],
+   "fr": [
+    "Et il va te demander<br>un service 😂<br><small>Toujours.</small>",
+    "Et il va te demander un service. Toujours."
+   ]
+  },
+  {
+   "bg": "dark",
+   "hold": 2.0,
+   "it": [
+    "LOGO",
+    ""
+   ],
+   "fr": [
+    "LOGO",
+    "Écris drop en DM pour la liste."
+   ]
+  }
+ ]
+}

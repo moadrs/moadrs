@@ -1,0 +1,46 @@
+{
+ "label": "QOBIYA · POV",
+ "tag": {
+  "it": "La felpa, in darija.",
+  "fr": "Le sweat, en darija."
+ },
+ "slides": [
+  {
+   "bg": "mkf:atay_dust_back_model.png",
+   "hold": 2.8,
+   "it": [
+    "",
+    ""
+   ],
+   "fr": [
+    "POV :<br>ta mère t'appelle :<br>« <span class='ar' style='font-size:140px'>أجي لهنا</span> »",
+    "أجي لهنا!"
+   ],
+   "voice": "zia"
+  },
+  {
+   "bg": "mkf:atay_dust_back_model.png",
+   "hold": 2.6,
+   "it": [
+    "",
+    ""
+   ],
+   "fr": [
+    "Tu repasses toute<br>ta journée dans ta tête 😅",
+    "Tu repasses toute ta journée dans ta tête."
+   ]
+  },
+  {
+   "bg": "dark",
+   "hold": 2.0,
+   "it": [
+    "LOGO",
+    ""
+   ],
+   "fr": [
+    "LOGO",
+    "Écris drop en DM pour la liste."
+   ]
+  }
+ ]
+}
