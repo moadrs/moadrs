@@ -11,8 +11,9 @@ G = 0.3  # gioco di accoppiamento per la stampa
 # ---------------- PARAMETRI ----------------
 LATO, H_VASS, R_ANG, PARETE, FONDO = 150, 22, 12, 3, 6
 R_COL, H_COL, R_CAVO = 15, 112, 6          # colonna centrale + canale cavo LED
-Z_BARRA, R_BARRA, L_BARRA = 85, 7, 124     # barra braccialetti
-Z_PIATTO, R_PIATTO, SP_PIATTO = 48, 50, 4  # piatto orecchini
+Z_BARRA, R_BARRA, L_BARRA = 95, 7, 124     # barra braccialetti
+Z_PIATTO, SP_PIATTO = 48, 4               # piastra orecchini
+LX_PIATTO, LY_PIATTO = 44, 124            # stretta in X: i braccialetti appesi le passano accanto
 H_TOT = 150
 
 def cyl(h, r, r2=None, z=0):
@@ -47,14 +48,15 @@ L_BR = L_BARRA/2 - R_COL + 14.5
 barra = cyl(L_BR, R_BARRA)
 barra += cyl(3, 12) + cyl(5, 12, R_BARRA, z=3)                       # tappo esterno con smusso 45 gradi
 
-# ---------- 3) PIATTO ORECCHINI ----------
-piatto = cyl(SP_PIATTO, R_PIATTO) - cyl(SP_PIATTO + 1, R_COL + G, z=-0.5)
-for r, n, d in ((44, 24, 1.8), (35, 18, 1.8), (26, 12, 1.2)):   # fori per ganci e perni
-    for i in range(n):
-        t = 2*np.pi*(i + 0.5*(r == 35))/n
-        piatto -= cyl(SP_PIATTO + 2, d/2, z=-1).translate((r*np.cos(t), r*np.sin(t), 0))
-piatto += (cyl(3, R_PIATTO + 1.5) - cyl(3, R_PIATTO - 1)).translate((0, 0, SP_PIATTO))  # bordino
-
+# ---------- 3) PIASTRA ORECCHINI (perpendicolare alla barra) ----------
+piatto = CS.square((LX_PIATTO - 20, LY_PIATTO - 20), center=True).offset(10, circular_segments=SEG).extrude(SP_PIATTO)
+bordo = CS.square((LX_PIATTO - 20, LY_PIATTO - 20), center=True).offset(10, circular_segments=SEG)
+piatto += (bordo - bordo.offset(-2.5, circular_segments=SEG)).extrude(3).translate((0, 0, SP_PIATTO))  # bordino
+piatto -= cyl(SP_PIATTO + 1, R_COL + G, z=-0.5)
+for x in (-15, -7.5, 0, 7.5, 15):                 # 50 fori per orecchini a gancio e a perno
+    for y in (24, 32, 40, 48, 56):
+        for sy in (-1, 1):
+            piatto -= cyl(SP_PIATTO + 2, 0.9, z=-1).translate((x, sy*y, 0))
 # ---------- 4) PARALUME con mozzo (stampato capovolto) ----------
 z0 = H_TOT - 40
 par = cyl(40, 62, 42, z=z0) - cyl(40 - 2.5, 60, 40.2, z=z0 - 0.01)    # cono parete 2 mm
@@ -69,11 +71,11 @@ for i in range(12):
     par -= M.cube((3, 30, 22)).translate((-1.5, 38, z0 + 8)).rotate((0, 0, t))
 
 parts = {"1_vassoio_colonna": corpo, "2_braccio_braccialetti_x2": barra,
-         "3_piatto_orecchini": piatto, "4_paralume": par}
+         "3_piastra_orecchini": piatto, "4_paralume": par}
 
 def tm(man):
     m = man.to_mesh()
-    return trimesh.Trimesh(np.array(m.vert_properties)[:, :3], np.array(m.tri_verts), process=True)
+    return trimesh.Trimesh(np.array(m.vert_properties)[:, :3], np.array(m.tri_verts), process=False)
 
 if __name__ == "__main__":
     import os

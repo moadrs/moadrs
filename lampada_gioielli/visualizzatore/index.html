@@ -1,0 +1,79 @@
+<!DOCTYPE html><html><head><style>body{margin:0;background:#000}</style>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+</head><body><script type="module">
+import * as THREE from 'three';
+import {STLLoader} from 'three/addons/loaders/STLLoader.js';
+import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
+const P = new URLSearchParams(location.search);
+const W=1600,H=1200;
+const r=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});
+r.setSize(W,H); r.shadowMap.enabled=true; r.shadowMap.type=THREE.PCFSoftShadowMap;
+r.toneMapping=THREE.ACESFilmicToneMapping; r.toneMappingExposure=1.0;
+document.body.appendChild(r.domElement);
+const s=new THREE.Scene();
+const pm=new THREE.PMREMGenerator(r); s.environment=pm.fromScene(new RoomEnvironment(),0.04).texture;
+s.environmentIntensity=0.35;
+// sfondo: tavolo in legno + muro caldo
+s.background=new THREE.Color(0xe9dfd3);
+const floorTex=(()=>{const c=document.createElement('canvas');c.width=c.height=1024;const g=c.getContext('2d');
+ for(let y=0;y<1024;y++){const v=150+40*Math.sin(y*0.05+Math.sin(y*0.013)*4)+Math.random()*12;g.fillStyle=`rgb(${v+40|0},${v*0.72|0},${v*0.45|0})`;g.fillRect(0,y,1024,1);}
+ const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;t.wrapS=t.wrapT=THREE.RepeatWrapping;t.repeat.set(2,2);return t;})();
+const floor=new THREE.Mesh(new THREE.PlaneGeometry(2000,2000),new THREE.MeshStandardMaterial({map:floorTex,roughness:0.55}));
+floor.rotation.x=-Math.PI/2; floor.receiveShadow=true; s.add(floor);
+const wall=new THREE.Mesh(new THREE.PlaneGeometry(2000,1000),new THREE.MeshStandardMaterial({color:0xefe6da,roughness:1}));
+wall.position.set(0,500,-260); wall.receiveShadow=true; s.add(wall);
+
+const root=new THREE.Group(); root.rotation.x=-Math.PI/2; s.add(root); // Z-up -> Y-up
+const L=new STLLoader();
+const load=f=>new Promise(res=>L.load(f,g=>{g.computeVertexNormals();res(g)}));
+const pla=(c,o={})=>new THREE.MeshPhysicalMaterial({color:c,roughness:0.45,clearcoat:0.15,...o});
+const add=(g,m,fn)=>{const me=new THREE.Mesh(g,m);me.castShadow=me.receiveShadow=true;fn&&fn(me);root.add(me);return me;};
+const [g1,g2,g3,g4]=await Promise.all(['1_vassoio_colonna.stl','2_braccio_braccialetti_x2.stl','3_piastra_orecchini.stl','4_paralume.stl'].map(load));
+const base=0xf3ede4, accent=0xd9b38c;
+add(g1,pla(base));
+add(g2,pla(accent),m=>{m.rotation.y=Math.PI/2;m.position.set(-62,0,95);});
+add(g2,pla(accent),m=>{m.rotation.y=-Math.PI/2;m.position.set(62,0,95);});
+add(g3,pla(accent),m=>{m.position.z=48;});
+const on=P.get('on')!=='0';
+const shade=add(g4,new THREE.MeshPhysicalMaterial({color:0xfffaf0,roughness:0.6,transmission:0.0,
+  emissive:on?0xffd9a0:0x000000,emissiveIntensity:on?0.55:0,side:THREE.DoubleSide}));
+shade.castShadow=false;
+// LED
+if(on){const led=new THREE.Mesh(new THREE.TorusGeometry(30,2.5,12,64),new THREE.MeshBasicMaterial({color:0xfff3d6}));
+ led.position.z=146; root.add(led);
+ const pl=new THREE.PointLight(0xffd7a0,9000,0,1.6); pl.position.set(0,0,138); pl.castShadow=true; pl.shadow.mapSize.set(2048,2048); pl.shadow.radius=4; root.add(pl);
+ const sp=new THREE.PointLight(0xffd7a0,1500,0,1.8); sp.position.set(0,0,100); root.add(sp);}
+// gioielli
+const gold=new THREE.MeshPhysicalMaterial({color:0xffcf6a,metalness:1,roughness:0.18});
+const silver=new THREE.MeshPhysicalMaterial({color:0xe8e8ee,metalness:1,roughness:0.15});
+const pearl=new THREE.MeshPhysicalMaterial({color:0xfff6ee,roughness:0.25,sheen:1,clearcoat:1});
+const J=(geo,mat,x,y,z,rx=0,ry=0,rz=0)=>{const m=new THREE.Mesh(geo,mat);m.position.set(x,y,z);m.rotation.set(rx,ry,rz);m.castShadow=true;root.add(m);return m;};
+// braccialetti appesi ai bracci
+const BZ=95+7;
+[[-50,gold,33],[-36,silver,31],[36,gold,32]].forEach(([x,mat,R])=>J(new THREE.TorusGeometry(R,2.4,16,90),mat,x,0,BZ-R-0.5,0,Math.PI/2,0));
+for(let i=0;i<26;i++){const a=i/26*Math.PI*2;J(new THREE.SphereGeometry(3.4,20,14),pearl,51,Math.sin(a)*29,BZ-32+Math.cos(a)*29);}
+// orecchini a cerchio appesi sotto la piastra
+[[-7.5,-56],[7.5,-48],[-7.5,-32],[0,40],[7.5,56],[-15,48]].forEach(([x,y],i)=>{const m=J(new THREE.TorusGeometry(7,0.9,10,40),i%2?gold:silver,x,y,48-7.5);m.rotation.set(Math.PI/2,0,0);});
+// orecchini a perno (perle) sopra la piastra
+[[-15,-24],[0,-24],[15,-40],[0,-48],[-15,32],[7.5,24],[15,40],[-7.5,56]].forEach(([x,y],i)=>J(new THREE.SphereGeometry(i%3?3:3.8,16,12),i%3?pearl:gold,x,y,48+4+3));
+// anelli nel vassoio
+J(new THREE.TorusGeometry(9,1.6,14,48),gold,45,-30,7.6);
+J(new THREE.TorusGeometry(8.5,1.4,14,48),silver,-40,-42,7.5);
+J(new THREE.SphereGeometry(3.2,16,12),new THREE.MeshPhysicalMaterial({color:0xff6688,roughness:0,transmission:0.6,ior:2.4}),-40,-50.5,10);
+// collana nello scomparto posteriore
+const pts=[];for(let i=0;i<=120;i++){const t=i/120*Math.PI*2;pts.push(new THREE.Vector3(30*Math.cos(t)+Math.sin(t*3)*4,45+18*Math.sin(t),7.2));}
+J(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts,true),200,1,8,true),gold,0,0,0);
+
+// luce ambiente
+s.add(new THREE.HemisphereLight(0xfff4e6,0x8a6a50,on?0.5:1.2));
+const sun=new THREE.DirectionalLight(0xfff0e0,on?1.0:2.5); sun.position.set(-250,400,300); sun.castShadow=true;
+sun.shadow.mapSize.set(2048,2048); Object.assign(sun.shadow.camera,{left:-200,right:200,top:200,bottom:-200,near:10,far:1200}); sun.shadow.radius=6; s.add(sun);
+
+if(P.get('dark')){s.background=new THREE.Color(0x1a1410);wall.material.color.set(0x3a3028);s.environmentIntensity=0.06;
+ s.children.forEach(o=>{if(o.isHemisphereLight)o.intensity=0.08;if(o.isDirectionalLight)o.intensity=0.05;});
+ shade.material.emissiveIntensity=0.9; r.toneMappingExposure=1.3;}
+const cam=new THREE.PerspectiveCamera(+(P.get('fov')||32),W/H,1,3000);
+const [cx,cy,cz]=(P.get('cam')||'230,210,300').split(',').map(Number);
+cam.position.set(cx,cy,cz); cam.lookAt(0,+(P.get('ty')||70),0);
+r.render(s,cam); window.done=true;
+</script></body></html>

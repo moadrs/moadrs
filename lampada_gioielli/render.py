@@ -38,7 +38,7 @@ def rect(x0, y0, w, h, c, **k): ax.add_patch(plt.Rectangle((x0, y0), w, h, fc=c,
 rect(-75, 0, 150, g.H_VASS, "#e8d9c4")                       # vassoio
 rect(-R, g.H_VASS, 2*R, g.H_COL - g.H_VASS, "#e8d9c4")       # colonna
 ax.plot([-6, -6, 6, 6], [2, g.H_COL, g.H_COL, 2], "k--", lw=0.8)  # canale cavo
-rect(-g.R_PIATTO, g.Z_PIATTO, 2*g.R_PIATTO, 4, "#d4af7a")
+rect(-g.LX_PIATTO/2, g.Z_PIATTO, g.LX_PIATTO, 4, "#d4af7a")
 rect(-62, Z - 7, 124, 14, "#c9a66b")
 
 for xc in (-62, 59): rect(xc, Z - 12, 3, 24, "#c9a66b")
@@ -53,10 +53,10 @@ def dim(x1, y1, x2, y2, t, off=(0, 0), rot=0):
 dim(-75, -12, 75, -12, "150 mm (base 150 × 150)")
 dim(92, 0, 92, 150, "150 mm altezza totale", rot=90)
 dim(-62, 100, 62, 100, "barra braccialetti 124 mm  (Ø14)", off=(0, 0))
-dim(-50, 60, 50, 60, "piatto orecchini Ø100  (fori Ø1,8)", off=(0, 0))
+dim(-22, 62, 22, 62, "piastra orecchini 44 × 124", off=(0, 5))
 dim(-62, 162, 62, 162, "paralume Ø124 → Ø84, h 40")
 dim(-85, 0, -85, g.H_VASS, "22", off=(-6, 0))
-dim(-88, 0, -88, Z, "85", off=(-6, 0))
+dim(-88, 0, -88, Z, "95", off=(-6, 0))
 dim(-100, 0, -100, g.Z_PIATTO, "48", off=(-6, 0))
 dim(-15, 30, 15, 30, "Ø30", off=(0, 4))
 ax.annotate("canale cavo Ø12\n(uscita sotto, sul retro)", (6, 20), (30, 32), fontsize=8, arrowprops=dict(arrowstyle="->"))
