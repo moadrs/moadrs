@@ -56,5 +56,5 @@ Formato: 7–9 s, modello di schiena, battuta in darija (voce zia/driver) + comm
 - Da prendere (senza copiare frasi): video di 7–10 s "POV" con mockup modello di schiena + suono di tendenza; frasi corte e ironiche su famiglia/coppia/orgoglio; felpa crema.
 - Differenza Qobiya: darija in lettere arabe + latine, scenette del bled, voce.
 
-- 08/12 TikTok 19:30 (promemoria): POV « واخا » (felpa crema HCHOUMA) — pov_wakha_fr_music.mp4
+- 08/12 TikTok 19:30 (promemoria): POV « واخا » (felpa crema HCHOUMA) — pov_wakha_fr_music.mp4 → CARICATO a mano 08/12 con voce (pov_wakha_fr_voce_music.mp4)
 - 10/12 TikTok 19:30 (promemoria): POV « غير دقيقة » (felpa nera MACHI MOCHKIL) — pov_minute_fr_music.mp4
