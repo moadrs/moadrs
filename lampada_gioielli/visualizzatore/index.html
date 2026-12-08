@@ -40,9 +40,9 @@ const shade=add(g4,new THREE.MeshPhysicalMaterial({color:0xfffaf0,roughness:0.6,
 shade.castShadow=false;
 // LED
 if(on){const led=new THREE.Mesh(new THREE.TorusGeometry(30,2.5,12,64),new THREE.MeshBasicMaterial({color:0xfff3d6}));
- led.position.z=146; root.add(led);
- const pl=new THREE.PointLight(0xffd7a0,9000,0,1.6); pl.position.set(0,0,138); pl.castShadow=true; pl.shadow.mapSize.set(2048,2048); pl.shadow.radius=4; root.add(pl);
- const sp=new THREE.PointLight(0xffd7a0,1500,0,1.8); sp.position.set(0,0,100); root.add(sp);}
+ led.position.z=186; root.add(led);
+ const pl=new THREE.PointLight(0xffd7a0,9000,0,1.6); pl.position.set(0,0,178); pl.castShadow=true; pl.shadow.mapSize.set(2048,2048); pl.shadow.radius=4; root.add(pl);
+ const sp=new THREE.PointLight(0xffd7a0,1500,0,1.8); sp.position.set(0,0,140); root.add(sp);}
 // gioielli
 const gold=new THREE.MeshPhysicalMaterial({color:0xffcf6a,metalness:1,roughness:0.18});
 const silver=new THREE.MeshPhysicalMaterial({color:0xe8e8ee,metalness:1,roughness:0.15});

@@ -10,11 +10,11 @@ G = 0.3  # gioco di accoppiamento per la stampa
 
 # ---------------- PARAMETRI ----------------
 LATO, H_VASS, R_ANG, PARETE, FONDO = 150, 22, 12, 3, 6
-R_COL, H_COL, R_CAVO = 15, 112, 6          # colonna centrale + canale cavo LED
+R_COL, H_COL, R_CAVO = 15, 152, 6          # colonna centrale + canale cavo LED
 Z_BARRA, R_BARRA, L_BARRA = 95, 7, 124     # barra braccialetti
 Z_PIATTO, SP_PIATTO = 48, 4               # piastra orecchini
 LX_PIATTO, LY_PIATTO = 44, 124            # stretta in X: i braccialetti appesi le passano accanto
-H_TOT = 150
+H_TOT = 190
 
 def cyl(h, r, r2=None, z=0):
     return M.cylinder(h, r, r if r2 is None else r2, SEG).translate((0, 0, z))

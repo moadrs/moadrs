@@ -19,7 +19,7 @@ def draw(ax, parts, elev, azim, light=True):
         c = np.array(matplotlib.colors.to_rgb(col))
         pc = Poly3DCollection(tris, facecolors=np.clip(c[None]*sh[:, None], 0, 1), edgecolor="none")
         ax.add_collection3d(pc)
-    ax.set_xlim(-80, 80); ax.set_ylim(-80, 80); ax.set_zlim(-5, 155)
+    ax.set_xlim(-100, 100); ax.set_ylim(-100, 100); ax.set_zlim(-5, 195)
     ax.set_box_aspect((1, 1, 1)); ax.view_init(elev, azim); ax.axis("off")
 
 fig = plt.figure(figsize=(14, 7.5), dpi=130)
@@ -28,12 +28,12 @@ ax.set_title("Lampada LED porta-gioielli – montata", fontsize=13)
 # esploso
 ex = [(g.corpo, "#e8d9c4"), (arm1.translate((-30, 0, 0)), "#c9a66b"), (arm2.translate((30, 0, 0)), "#c9a66b"),
       (g.piatto.translate((0, 0, g.Z_PIATTO + 10)), "#d4af7a"), (g.par.translate((0, 0, 25)), "#fff6dc")]
-ax2 = fig.add_subplot(122, projection="3d"); draw(ax2, ex, 18, -60); ax2.set_zlim(-5, 180); ax2.set_xlim(-100,100); ax2.set_ylim(-100,100)
+ax2 = fig.add_subplot(122, projection="3d"); draw(ax2, ex, 18, -60); ax2.set_zlim(-5, 220); ax2.set_xlim(-100,100); ax2.set_ylim(-100,100)
 ax2.set_title("Esploso: 1 vassoio+colonna · 2 bracci (x2) · 3 piatto orecchini · 4 paralume", fontsize=10)
 plt.tight_layout(); plt.savefig("anteprima_3d.png", facecolor="white")
 
 # ---------- disegno quotato (vista frontale) ----------
-fig, ax = plt.subplots(figsize=(11, 10), dpi=130)
+fig, ax = plt.subplots(figsize=(11, 12), dpi=130)
 def rect(x0, y0, w, h, c, **k): ax.add_patch(plt.Rectangle((x0, y0), w, h, fc=c, ec="k", lw=1.2, **k))
 rect(-75, 0, 150, g.H_VASS, "#e8d9c4")                       # vassoio
 rect(-R, g.H_VASS, 2*R, g.H_COL - g.H_VASS, "#e8d9c4")       # colonna
@@ -42,25 +42,25 @@ rect(-g.LX_PIATTO/2, g.Z_PIATTO, g.LX_PIATTO, 4, "#d4af7a")
 rect(-62, Z - 7, 124, 14, "#c9a66b")
 
 for xc in (-62, 59): rect(xc, Z - 12, 3, 24, "#c9a66b")
-ax.add_patch(plt.Polygon([(-62, 110), (-42, 150), (42, 150), (62, 110)], fc="#fff6dc", ec="k", lw=1.2))
-rect(-18.5, 97, 37, 53, "none", ls=":")
-for xx in (-30, 30): ax.add_patch(plt.Circle((xx, 146), 2.5, color="#ffcc33"))
-ax.text(0, 143, "LED", ha="center", fontsize=9, color="#a07000")
+ax.add_patch(plt.Polygon([(-62, g.H_TOT-40), (-42, g.H_TOT), (42, g.H_TOT), (62, g.H_TOT-40)], fc="#fff6dc", ec="k", lw=1.2))
+rect(-18.5, g.H_COL-15, 37, g.H_TOT-g.H_COL+15, "none", ls=":")
+for xx in (-30, 30): ax.add_patch(plt.Circle((xx, g.H_TOT-4), 2.5, color="#ffcc33"))
+ax.text(0, g.H_TOT-7, "LED", ha="center", fontsize=9, color="#a07000")
 def dim(x1, y1, x2, y2, t, off=(0, 0), rot=0):
     ax.annotate("", (x1, y1), (x2, y2), arrowprops=dict(arrowstyle="<->", lw=1))
     ax.text((x1+x2)/2 + off[0], (y1+y2)/2 + off[1], t, ha="center", va="center", fontsize=10, rotation=rot,
             bbox=dict(fc="white", ec="none", pad=1))
 dim(-75, -12, 75, -12, "150 mm (base 150 × 150)")
-dim(92, 0, 92, 150, "150 mm altezza totale", rot=90)
+dim(92, 0, 92, g.H_TOT, f"{g.H_TOT} mm altezza totale", rot=90)
 dim(-62, 100, 62, 100, "barra braccialetti 124 mm  (Ø14)", off=(0, 0))
 dim(-22, 62, 22, 62, "piastra orecchini 44 × 124", off=(0, 5))
-dim(-62, 162, 62, 162, "paralume Ø124 → Ø84, h 40")
+dim(-62, g.H_TOT+12, 62, g.H_TOT+12, "paralume Ø124 → Ø84, h 40")
 dim(-85, 0, -85, g.H_VASS, "22", off=(-6, 0))
 dim(-88, 0, -88, Z, "95", off=(-6, 0))
 dim(-100, 0, -100, g.Z_PIATTO, "48", off=(-6, 0))
 dim(-15, 30, 15, 30, "Ø30", off=(0, 4))
 ax.annotate("canale cavo Ø12\n(uscita sotto, sul retro)", (6, 20), (30, 32), fontsize=8, arrowprops=dict(arrowstyle="->"))
 ax.annotate("4 scomparti\n(anelli, orecchini, collane…)", (50, 15), (40, -40), fontsize=8, arrowprops=dict(arrowstyle="->"))
-ax.set_xlim(-115, 115); ax.set_ylim(-50, 175); ax.set_aspect("equal"); ax.axis("off")
+ax.set_xlim(-115, 115); ax.set_ylim(-50, g.H_TOT+25); ax.set_aspect("equal"); ax.axis("off")
 ax.set_title("Vista frontale quotata (mm)", fontsize=14)
 plt.savefig("disegno_quotato.png", facecolor="white", bbox_inches="tight")
