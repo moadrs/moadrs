@@ -23,6 +23,9 @@ Per cambiare l'altezza basta modificare `H_COL` e `H_TOT` in `genera_modello.py`
 3. Inserire i 2 bracci nel foro a 95 mm (se troppo stretti, carta vetrata; se larghi, una goccia di colla).
 4. Incollare l'anello/striscia LED sotto il tetto del paralume, far uscire il cavo dalla finestrella del mozzo e appoggiare il paralume sulla colonna.
 
+![montaggio LED](montaggio_led_1.png)
+![dettaglio paralume](montaggio_led_2.png)
+
 **LED consigliato:** anello LED o striscia LED **USB 5 V** (o a batteria) – scaldano poco, adatti al PLA.
 Non usare lampadine a incandescenza o alogene (il PLA si deforma oltre ~55 °C).
 
