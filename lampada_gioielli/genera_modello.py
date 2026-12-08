@@ -15,6 +15,14 @@ Z_BARRA, R_BARRA, L_BARRA = 95, 7, 124     # barra braccialetti
 Z_PIATTO, SP_PIATTO = 48, 4               # piastra orecchini
 LX_PIATTO, LY_PIATTO = 44, 124            # stretta in X: i braccialetti appesi le passano accanto
 H_TOT = 190
+# VARIANTE: "rettangolare" (piastra 44x124), "tondo60" (piatto Ø60), "tondo100" (piatto Ø100 piu' in basso, barra piu' in alto)
+import os
+VARIANTE = os.environ.get("VARIANTE", "rettangolare")
+R_TONDO = 0
+if VARIANTE == "tondo60":
+    R_TONDO = 30
+elif VARIANTE == "tondo100":
+    R_TONDO, Z_PIATTO, Z_BARRA = 50, 40, 120
 
 def cyl(h, r, r2=None, z=0):
     return M.cylinder(h, r, r if r2 is None else r2, SEG).translate((0, 0, z))
@@ -57,6 +65,16 @@ for x in (-15, -7.5, 0, 7.5, 15):                 # 50 fori per orecchini a ganc
     for y in (24, 32, 40, 48, 56):
         for sy in (-1, 1):
             piatto -= cyl(SP_PIATTO + 2, 0.9, z=-1).translate((x, sy*y, 0))
+if R_TONDO:  # piatto rotondo al posto della piastra
+    piatto = cyl(SP_PIATTO, R_TONDO) - cyl(SP_PIATTO + 1, R_COL + G, z=-0.5)
+    giri = [(R_TONDO - 6, 0.9), (R_TONDO - 14, 0.9), (R_TONDO - 22, 0.6)]
+    for k, (r, d) in enumerate([g for g in giri if g[0] > R_COL + 5]):
+        n = int(2*np.pi*r/7.5)
+        for i in range(n):
+            t = 2*np.pi*(i + 0.5*(k % 2))/n
+            piatto -= cyl(SP_PIATTO + 2, d, z=-1).translate((r*np.cos(t), r*np.sin(t), 0))
+    piatto += (cyl(3, R_TONDO) - cyl(3, R_TONDO - 2.5)).translate((0, 0, SP_PIATTO))  # bordino
+
 # ---------- 4) PARALUME con mozzo (stampato capovolto) ----------
 z0 = H_TOT - 40
 par = cyl(40, 62, 42, z=z0) - cyl(40 - 2.5, 60, 40.2, z=z0 - 0.01)    # cono parete 2 mm
@@ -71,7 +89,7 @@ for i in range(12):
     par -= M.cube((3, 30, 22)).translate((-1.5, 38, z0 + 8)).rotate((0, 0, t))
 
 parts = {"1_vassoio_colonna": corpo, "2_braccio_braccialetti_x2": barra,
-         "3_piastra_orecchini": piatto, "4_paralume": par}
+         ("3_piastra_orecchini" if not R_TONDO else "3_piatto_orecchini_tondo"): piatto, "4_paralume": par}
 
 def tm(man):
     m = man.to_mesh()
@@ -80,6 +98,8 @@ def tm(man):
 if __name__ == "__main__":
     import os
     out = os.path.dirname(os.path.abspath(__file__))
+    if VARIANTE != "rettangolare":
+        out = os.path.join(out, "variante_" + VARIANTE); os.makedirs(out, exist_ok=True)
     for k, v in parts.items():
         mesh = tm(v)
         mesh.export(os.path.join(out, k + ".stl"))
