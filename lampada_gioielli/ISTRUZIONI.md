@@ -40,3 +40,9 @@ Non usare lampadine a incandescenza o alogene (il PLA si deforma oltre ~55 °C).
   6. **Piastra orecchini:** rettangolo 44 × 124 con raccordi R10 e foro Ø30,6, estrudi 4; fori Ø1,8 con *Serie rettangolare* (5 × 5 per lato, passo 7,5 × 8).
   7. **Paralume:** schizzo del profilo (trapezio Ø124→Ø84, h 40, spessore 2) → *Rivoluzione*; mozzo Ø37 con foro Ø30,6.
 - Tutte le misure sono parametri nel file `genera_modello.py`: cambiandoli e rilanciando lo script si rigenerano gli STL.
+
+## Aggiornamento: caricatore MagSafe sopra + correzione canale cavi
+- Nuovo pezzo `5_supporto_magsafe.stl`: si incolla sopra il paralume. Tasca Ø56,6 × 4,8 per il caricatore Apple MagSafe (~Ø55,9 × ~5 mm): **misurate il vostro** e cambiate `D_MAG`/`H_MAG` in `genera_modello.py` se serve.
+- Il cavo del MagSafe passa dall'asola nel tetto del paralume, entra nella finestra del mozzo (ora 14×14) e scende nel canale della colonna (ora Ø16) fino sotto la base, insieme al cavo del LED. Infilare **prima** il cavo MagSafe (spina USB-C dall'alto), poi la striscia LED.
+- **Correzione:** prima i due bracci entravano 14,5 mm nella colonna e bloccavano il canale del cavo. Ora entrano solo 6,5 mm (bracci lunghi 53,5): incollarli con una goccia di colla.
+- File aggiornati da ristampare: tutti tranne il piatto/piastra orecchini.

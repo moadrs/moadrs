@@ -29,7 +29,7 @@ const load=f=>new Promise(res=>L.load(f,g=>{g.computeVertexNormals();res(g)}));
 const pla=(c,o={})=>new THREE.MeshPhysicalMaterial({color:c,roughness:0.45,clearcoat:0.15,...o});
 const add=(g,m,fn)=>{const me=new THREE.Mesh(g,m);me.castShadow=me.receiveShadow=true;fn&&fn(me);root.add(me);return me;};
 const D=P.get('d')?P.get('d')+'/':''; const RT=+(P.get('rt')||0); const ZB=+(P.get('zb')||95), ZP=+(P.get('zp')||48);
-const [g1,g2,g3,g4]=await Promise.all(['1_vassoio_colonna.stl','2_braccio_braccialetti_x2.stl',RT?'3_piatto_orecchini_tondo.stl':'3_piastra_orecchini.stl','4_paralume.stl'].map(f=>load(D+f)));
+const [g1,g2,g3,g4,g5]=await Promise.all(['1_vassoio_colonna.stl','2_braccio_braccialetti_x2.stl',RT?'3_piatto_orecchini_tondo.stl':'3_piastra_orecchini.stl','4_paralume.stl','5_supporto_magsafe.stl'].map(f=>load(D+f)));
 const base=0xf3ede4, accent=0xd9b38c;
 add(g1,pla(base));
 add(g2,pla(accent),m=>{m.rotation.y=Math.PI/2;m.position.set(-62,0,ZB);});
@@ -39,6 +39,20 @@ const on=P.get('on')!=='0';
 const shade=add(g4,new THREE.MeshPhysicalMaterial({color:0xfffaf0,roughness:0.6,transmission:0.0,
   emissive:on?0xffd9a0:0x000000,emissiveIntensity:on?0.55:0,side:THREE.DoubleSide}));
 shade.castShadow=false;
+// supporto MagSafe + caricatore
+add(g5,pla(base),m=>{m.position.z=190;});
+const puck=new THREE.Group();
+const pw=new THREE.Mesh(new THREE.CylinderGeometry(27.95,27.95,5,64),new THREE.MeshPhysicalMaterial({color:0xf2f2f2,roughness:0.35,clearcoat:0.5}));
+pw.rotation.x=Math.PI/2; pw.position.z=2.5; pw.castShadow=true; puck.add(pw);
+const ring=new THREE.Mesh(new THREE.TorusGeometry(26.5,1.4,12,64),new THREE.MeshPhysicalMaterial({color:0xb8bcc2,metalness:0.9,roughness:0.25}));
+ring.position.z=4.6; puck.add(ring);
+const cab=new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3([[0,27,2.5],[0,31,2.0],[0,31,-3],[0,30,-12],[0,22,-20]].map(p=>new THREE.Vector3(...p))),40,1.6,8),new THREE.MeshStandardMaterial({color:0xf5f5f5}));
+puck.add(cab);
+puck.position.z=191.2; root.add(puck);
+if(P.get('phone')){const sh=new THREE.Shape();const w=71.5,h=147,r=10;sh.moveTo(-w/2+r,-h/2);sh.lineTo(w/2-r,-h/2);sh.quadraticCurveTo(w/2,-h/2,w/2,-h/2+r);sh.lineTo(w/2,h/2-r);sh.quadraticCurveTo(w/2,h/2,w/2-r,h/2);sh.lineTo(-w/2+r,h/2);sh.quadraticCurveTo(-w/2,h/2,-w/2,h/2-r);sh.lineTo(-w/2,-h/2+r);sh.quadraticCurveTo(-w/2,-h/2,-w/2+r,-h/2);
+ const ph=new THREE.Mesh(new THREE.ExtrudeGeometry(sh,{depth:7.8,bevelEnabled:true,bevelSize:0.8,bevelThickness:0.8,bevelSegments:3}),new THREE.MeshPhysicalMaterial({color:0x2b3a4a,metalness:0.3,roughness:0.3,clearcoat:1}));
+ ph.position.z=197; ph.rotation.z=0.35; ph.castShadow=true; root.add(ph);
+ const scr=new THREE.Mesh(new THREE.PlaneGeometry(66,141),new THREE.MeshBasicMaterial({color:0x111418}));scr.position.z=206.5;scr.rotation.z=0.35;root.add(scr);}
 // LED
 if(on){const led=new THREE.Mesh(new THREE.TorusGeometry(30,2.5,12,64),new THREE.MeshBasicMaterial({color:0xfff3d6}));
  led.position.z=186; root.add(led);

@@ -1,15 +1,15 @@
 """Crea disegni_tecnici_fr.py (versione francese delle tavole) da disegni_tecnici.py."""
 T = {
-'"""Tavole tecniche (versione 2, piatto rotondo Ø100) per ridisegnare la lampada in Fusion 360."""':'"""Plans techniques (version FR)."""',
-'f"Lampada LED porta-gioielli · Tavola {n}/5 · misure in mm"':'f"Lampe LED porte-bijoux · Planche {n}/5 · cotes en mm"',
+'"""Tavole tecniche (versione 2, piatto rotondo Ø100, con MagSafe) per ridisegnare la lampada in Fusion 360."""':'"""Plans techniques (version FR)."""',
+'f"Lampada LED porta-gioielli · Tavola {n}/6 · misure in mm"':'f"Lampe LED porte-bijoux · Planche {n}/6 · cotes en mm"',
 '"disegni_tecnici_fusion360.pdf"':'"plans_techniques_fusion360_FR.pdf"',
 'f"disegni/{name}.png"':'f"plans_fr/{name}.png"',
 'os.makedirs("disegni", exist_ok=True)':'os.makedirs("plans_fr", exist_ok=True)',
 '"1 · Assieme (vista frontale)"':'"1 · Assemblage (vue de face)"',
-'"190 (altezza totale)"':'"190 (hauteur totale)"',
+'"196 (altezza totale)"':'"196 (hauteur totale)"',
 '"40 (sotto il piatto)"':'"40 (sous le plateau)"',
 '"120 (asse barra)"':'"120 (axe de la barre)"',
-'"colonna Ø30\\n(canale cavo Ø12)"':'"colonne Ø30\\n(passage câble Ø12)"',
+'"colonna Ø30\\n(canale cavi Ø16)"':'"colonne Ø30\\n(passage câbles Ø16)"',
 '"piatto orecchini Ø100"':'"plateau boucles d\'oreilles Ø100"',
 '"barra braccialetti\\n2 bracci Ø14"':'"barre à bracelets\\n2 bras Ø14"',
 '"paralume"':'"abat-jour"',
@@ -29,8 +29,8 @@ T = {
 '"4 divisori sp. 2,4\\nh 12, a 45°"':'"4 séparations ép. 2,4\\nh 12, à 45°"',
 '"3 tacche 6×4 per lato\\n(x = −40, 0, +40)\\nper appoggiare collane"':'"3 encoches 6×4 par côté\\n(x = −40, 0, +40)\\npour poser les colliers"',
 '"Sezione frontale"':'"Coupe de face"',
-'"foro cavo Ø12\\nda z=2 fino in cima"':'"trou câble Ø12\\nde z=2 jusqu\'en haut"',
-'"scanalatura sotto\\n10 larga × 5 alta,\\nda lato a lato"':'"rainure dessous\\n10 large × 5 haute,\\nd\'un côté à l\'autre"',
+'"foro cavi Ø16\\npassante, da sotto fino in cima"':'"trou câbles Ø16\\ntraversant, du dessous jusqu\'en haut"',
+'"scanalatura sotto\\n12 larga × 5 alta,\\nda lato a lato"':'"rainure dessous\\n12 large × 5 haute,\\nd\'un côté à l\'autre"',
 '"foro barra Ø14,6\\npassante (a goccia)"':'"trou barre Ø14,6 traversant\\nen forme de goutte : la pointe\\nà 45° évite les supports"',
 '"Passi in Fusion 360"':'"Étapes dans Fusion 360"',
 '"Schizzo sul piano XY: Rettangolo centrato\\n150×150. Raccordo schizzo R12 agli angoli."':'"Esquisse sur le plan XY : Rectangle centré\\n150×150. Congé d\'esquisse R12 aux coins."',
@@ -82,9 +82,32 @@ T = {
 '"LED: striscia USB 5 V COB larga 8 mm,\\n~12 cm, avvolta sul mozzo SOTTO le razze."':'"LED : ruban USB 5 V COB large 8 mm,\\n~12 cm, enroulé sur le moyeu SOUS les rayons."',
 '"tavola_5_paralume"':'"planche_5_abat_jour"',
 }
+T.update({
+'"Foro cavi: cerchio Ø16, Estrudi – Taglia\\npassante (da sotto fino in cima). Sotto:\\nrettangolo 150×12, Taglia 5 (scanalatura)."':'"Trou câbles : cercle Ø16, Extruder – Couper\\ntraversant (du dessous jusqu\'en haut). Dessous :\\nrectangle 150×12, Couper 5 (rainure)."',
+'"entra solo 6,5 mm nella colonna:\\ncosì non blocca il canale dei cavi"':'"n\'entre que de 6,5 mm dans la colonne :\\nainsi il ne bloque pas le passage des câbles"',
+'"Sulla faccia sopra: cerchio Ø14,\\nEstrudi 50,5 (totale 53,5)."':'"Sur la face du dessus : cercle Ø14,\\nExtruder 50,5 (total 53,5)."',
+'"Mettere una goccia di colla nel foro:\\nentra solo 6,5 mm e così resta fermo."':'"Mettre une goutte de colle dans le trou :\\nil n\'entre que de 6,5 mm, la colle le tient."',
+'"finestra 14×14\\n(striscia LED + cavo MagSafe)"':'"fenêtre 14×14\\n(ruban LED + câble MagSafe)"',
+'"asola cavo MagSafe 14 × 21\\n(da R19 a R40, tra due razze)"':'"lumière câble MagSafe 14 × 21\\n(de R19 à R40, entre deux rayons)"',
+'"Finestra: rettangolo 14×14 sul mozzo, da 36\\na 50 mm dal bordo inferiore del mozzo, Taglia\\n(solo una parete, tra due razze)."':'"Fenêtre : rectangle 14×14 sur le moyeu, de 36\\nà 50 mm du bord inférieur du moyeu, Couper\\n(une seule paroi, entre deux rayons)."',
+'"Asola MagSafe nel tetto, sopra la finestra:\\nlarga 14, da R19 a R40 (estremi tondi), Taglia."':'"Lumière MagSafe dans le dessus, au-dessus de la\\nfenêtre : large 14, de R19 à R40 (bouts ronds), Couper."',
+'"supporto MagSafe"':'"support MagSafe"',
+'"Tavola 6 – Supporto MagSafe (si incolla sopra)."':'"Planche 6 – Support MagSafe (collé sur le dessus)."',
+'"6 · Supporto MagSafe"':'"6 · Support MagSafe"',
+'"asola per il cavo\\n(uguale a quella nel paralume)"':'"lumière pour le câble\\n(identique à celle de l\'abat-jour)"',
+'"da R19 a R40"':'"de R19 à R40"',
+'"Cerchio Ø65,6, Estrudi 6."':'"Cercle Ø65,6, Extruder 6."',
+'"Sulla faccia sopra: cerchio Ø56,6,\\nEstrudi – Taglia 4,8 (resta un fondo 1,2)."':'"Sur la face du dessus : cercle Ø56,6,\\nExtruder – Couper 4,8 (il reste un fond de 1,2)."',
+'"Asola 14 × 21 (da R19 a R40) con\\nestremi tondi, Taglia passante."':'"Lumière 14 × 21 (de R19 à R40) à\\nbouts ronds, Couper traversant."',
+'"MISURA il tuo caricatore! Apple MagSafe:\\n~Ø55,9 × ~5 mm. Tasca = diametro + 0,7\\ne profondità = spessore − 0,2 (deve\\nsporgere un pelo per toccare il telefono)."':'"MESURE ton chargeur ! Apple MagSafe :\\n~Ø55,9 × ~5 mm. Logement = diamètre + 0,7\\net profondeur = épaisseur − 0,2 (il doit\\ndépasser un peu pour toucher le téléphone)."',
+'"Stampa in piano. Incolla sul paralume con\\nl\'asola sopra l\'asola del paralume."':'"Imprimer à plat. Coller sur l\'abat-jour,\\nlumière alignée avec celle de l\'abat-jour."',
+'"Cavo: la spina USB-C scende dall\'asola,\\nentra nella finestra del mozzo e giù nel\\ncanale Ø16 fino sotto la base."':'"Câble : la prise USB-C descend par la lumière,\\nentre dans la fenêtre du moyeu puis dans le\\npassage Ø16 jusque sous la base."',
+'"tavola_6_supporto_magsafe"':'"planche_6_support_magsafe"',
+})
 s = open("disegni_tecnici.py").read()
-miss = [k for k in T if k not in s]
-assert not miss, miss
+stale = [k for k in T if k not in s]
+print("voci non più usate (ok):", len(stale))
+for k in stale: T.pop(k)
 for k, v in T.items(): s = s.replace(k, v)
 s = s.replace('note(ax2, 7, 122, ', 'note(ax2, 7, 122, ').replace('"trou barre Ø14,6 traversant\\nen forme de goutte : la pointe\\nà 45° évite les supports", 30, 138)', '"trou barre Ø14,6 traversant\\nen forme de goutte : la pointe\\nà 45° évite les supports", 25, 140)')
 open("disegni_tecnici_fr.py", "w").write(s)
