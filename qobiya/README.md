@@ -28,3 +28,8 @@
 `python3 tools/compose_mockup.py design/<nome>_retro_4500x5400.png <nome>` → `mockup/<nome>_back_flat.png` e `_back_model.png`
 (usa blank_back_flat/model, felpa nera con retro vuoto; posizione calibrata su mm_back, verificata con mmtest).
 Felpa bianca (white_*): il "QOBIYA" crema del logo sparisce → servono versioni con testo scuro per colori chiari.
+
+## Video stock (dal 09/12)
+- Fonte: Mixkit (mixkit.co). Usare SOLO clip con licenza **Stock Video Free** (data-license="videoFree" nella pagina del video). Le "Restricted" non si possono usare per un brand.
+- Mai far sembrare le persone delle clip testimonial di Qobiya: luoghi, oggetti, persone lontane o di spalle.
+- stock_bled_fr: clip Mixkit 4084 (aereo), 4625 (carrello bagagli), 4285 (cammelli) + mockup mm_dust.

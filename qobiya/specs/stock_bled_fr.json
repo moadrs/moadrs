@@ -1,0 +1,65 @@
+{
+ "label": "QOBIYA · POV",
+ "tag": {
+  "it": "La felpa, in darija.",
+  "fr": "Le sweat, en darija."
+ },
+ "slides": [
+  {
+   "bg": "dark",
+   "fr": [
+    "POV :<br>tu rentres au bled<br>pour les vacances ✈️",
+    "Quand tu rentres au bled pour les vacances…"
+   ],
+   "it": [
+    "",
+    ""
+   ]
+  },
+  {
+   "bg": "dark",
+   "fr": [
+    "Valise : 32 kg 😭<br><small>Huile, msemen, cadeaux…</small>",
+    "Valise : trente-deux kilos."
+   ],
+   "it": [
+    "",
+    ""
+   ]
+  },
+  {
+   "bg": "dark",
+   "voice": "zia",
+   "fr": [
+    "La tata t'accueille :<br>« <span class='ar' style='font-size:140px'>سمنتي</span> »",
+    "مرحبا بيك! تبارك الله، سمنتي!"
+   ],
+   "it": [
+    "",
+    ""
+   ]
+  },
+  {
+   "bg": "mkf:mm_dust_back_model.png",
+   "fr": [
+    "Toi :<br>« <span class='ar' style='font-size:140px'>ماشي مشكل</span> »",
+    "ماشي مشكل"
+   ],
+   "it": [
+    "",
+    ""
+   ]
+  },
+  {
+   "bg": "dark",
+   "fr": [
+    "LOGO",
+    "Écris drop en DM pour la liste."
+   ],
+   "it": [
+    "LOGO",
+    ""
+   ]
+  }
+ ]
+}
