@@ -24,6 +24,9 @@ Tappe: 300 il 16/12 · 1.500 il 31/12 · 5.000 il 15/01 · 10.000 il 30/01. Ulti
 - Scenette "Au bled" 10–15 s con voce (ElevenLabs voice `SAEgqEoKAhh3ITNMHbOP`, eleven_v4, darija in lettere arabe) + mockup veri.
 - POV 7–10 s senza voce: modello di schiena con la felpa, scritta ironica darija (arabo) + traduzione FR, poi logo (`specs/pov_*.json`).
 - **Decisione 07/12: si cambia modo.** Formato principale = POV corti 7–9 s CON voce (battuta darija del personaggio + commento FR), in francese, 1 video al giorno su TikTok. Lista in `piano_contenuti.md` (sezione POV con voce).
+- **09/12 diagnosi:** TikTok media 2–3 s di visione, 0 follower dai video; IG skip 76% nei primi 3 s. Causa: video che sembrano pubblicità (mockup fermi). L'utente NON vuole clip amatoriali ("non professionale") e lascia decidere tutto a Claude.
+- **09/12 test nuovo stile:** clip stock professionali Mixkit (solo licenza Free, vedi README) + testo POV + voce + mockup + logo. Primo: `stock_bled_fr_music.mp4` → TT 09/12 (al posto di atay_zia_it), IG 17/12. Il 10/12 confrontare tempo medio di visione con i POV (2,4 s): se meglio → farne di più.
+- Buffer: create_post funziona; edit_post e upload_asset negati (permessi) → non si possono modificare post esistenti.
 - Ispirazione Club Maghreb: SOLO idee di formato, mai copiare frasi o disegni.
 - Dati 07/12: TikTok manuale MOUL TAXI FR 565 views (migliore), ATAY FR 273, SAFI FR 76, Ep1 FR 73 (in calo). IG migliore "Qobiya è tornata" 334 views.
 - Strumenti: `tools/make_video.py`, `tools/add_music.sh`, `tools/compose_mockup.py`, `tools/dark_design.py`. Usare sempre le versioni `*_music.mp4`.
