@@ -94,3 +94,49 @@ Ciao! Sono Moad di Raissgraphique, creo grafiche Instagram per saloni della zona
 Vi ho preparato 3 post di prova per le feste con il vostro nome: ve li allego, sono un regalo senza impegno.
 Colori e testi si cambiano come volete. Se vi piacciono posso prepararvi i post di tutto il mese!
 ```
+
+---
+
+# Giro "siti di prova" (10 dicembre 2026)
+Regola: **1–2 messaggi al giorno**, mandati a mano. Allega l'immagine `<nome>_sito.png`.
+Prima di scrivere, controlla in 1 minuto su Google che non abbiano già un sito.
+
+## 7. Numero 8 Parrucchiere – Mondovì (Via Botta 8)
+**WhatsApp:** https://wa.me/393395690422 · **Allega:** `numero8_sito.png`
+```
+Buongiorno! Sono Moad di Raissgraphique, faccio siti web per attività della zona.
+Ho visto che Numero 8 non ha ancora un sito, così vi ho preparato una bozza gratuita: si vede bene anche dal telefono e ha il pulsante per prenotare su WhatsApp. Ve la allego.
+Nessun impegno: se vi piace ne parliamo, altrimenti tenetela come idea. Buon lavoro!
+```
+
+## 8. Pizz'Elia – Fossano (Via Matteotti 10)
+**Dove:** Instagram o Facebook (cerca "Pizz'Elia Fossano"). Tel. fisso 0172 243187. **Allega:** `pizzelia_sito.png`
+```
+Ciao! Sono Moad di Raissgraphique, faccio siti per pizzerie e locali della zona.
+Ho letto tante recensioni sulla vostra pizza a lievito madre e ho notato che non avete un sito: vi ho preparato una bozza gratuita, con pizze vegane, birre artigianali e il pulsante per ordinare. Ve la allego!
+Nessun impegno, se vi interessa ne parliamo.
+```
+
+## 9. La Pizzoteca – Fossano (Via Verdi 7)
+**Dove:** Instagram o Facebook (cerca "La Pizzoteca Fossano"). **Allega:** `pizzoteca_sito.png`
+```
+Ciao! Sono Moad di Raissgraphique, faccio siti per locali della zona.
+L'idea della pizzeria-biblioteca mi è piaciuta un sacco, così vi ho preparato una bozza di sito "a catalogo", con il pulsante per ordinare da asporto. Ve la allego, è gratis.
+Se vi piace ne parliamo, altrimenti nessun problema. Buon lavoro!
+```
+
+## 10. Cremeria La Fontana – Farigliano (Piazza Vittorio Emanuele II 44)
+**Dove:** Instagram o Facebook, oppure di persona (è a Farigliano!). Tel. fisso 0173 76767. **Allega:** `cremeria_fontana_sito.png`
+```
+Ciao! Sono Moad, anche io di Farigliano 🙂 Faccio siti e grafiche per le attività della zona (Raissgraphique).
+Vi ho preparato una bozza gratuita di sito per la Cremeria, che si vede bene anche dal telefono: ve la allego.
+Se vi piace ne parliamo quando passo in piazza, altrimenti tenetela come idea!
+```
+
+## 11. Agriturismo Pianbosco – Farigliano (Località Pianbosco 32)
+**Dove:** Facebook/Instagram o il numero su Google Maps (cerca "Agriturismo Pianbosco"). **Allega:** `pianbosco_sito.png`
+```
+Buongiorno! Sono Moad di Raissgraphique, di Farigliano. Faccio siti web per agriturismi e locali delle Langhe.
+Ho visto che non avete un sito vostro, così vi ho preparato una bozza gratuita con la terrazza, la cucina e il pulsante per prenotare un tavolo: ve la allego.
+Nessun impegno: se vi interessa ne parliamo. Buona giornata!
+```
