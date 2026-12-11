@@ -1,0 +1,77 @@
+{
+ "label": "QOBIYA · EP. 03",
+ "tag": {
+  "it": "La felpa, in darija.",
+  "fr": "Le sweat, en darija."
+ },
+ "slides": [
+  {
+   "bg": "redbg",
+   "red": true,
+   "fr": [
+    "Ho perso<br><b>8.000 €</b>.<br><small>Poi ho fatto 3 scelte.</small>",
+    "J'ai perdu huit mille euros. Alors j'ai fait trois choix."
+   ],
+   "it": [
+    "",
+    ""
+   ]
+  },
+  {
+   "bg": "backfull",
+   "fr": [
+    "<b>1.</b> Parlare la nostra lingua.<br><span class='ar'>الدارجة</span>",
+    "Un : parler notre langue. La darija."
+   ],
+   "it": [
+    "",
+    ""
+   ]
+  },
+  {
+   "bg": "trio",
+   "fr": [
+    "<b>2.</b> Niente magazzino.<br><small>Prima chiedo a voi quale volete.</small>",
+    "Deux : pas de stock. Je vous demande d'abord."
+   ],
+   "it": [
+    "",
+    ""
+   ]
+  },
+  {
+   "bg": "zel",
+   "fr": [
+    "<b>3.</b> Zero euro spesi<br>finché non siete <b>100</b>.",
+    "Trois : zéro euro dépensé, tant que vous n'êtes pas cent."
+   ],
+   "it": [
+    "",
+    ""
+   ]
+  },
+  {
+   "bg": "redbg",
+   "red": true,
+   "fr": [
+    "Ep. 4?<br>Scrivi <b style='font-size:150px'>2</b><br>nei commenti 👇<br><small>e seguimi per non perderlo</small>",
+    "Tu veux l'épisode quatre ? Écris deux en commentaire, et suis-moi."
+   ],
+   "it": [
+    "",
+    ""
+   ]
+  },
+  {
+   "bg": "dark",
+   "fr": [
+    "LOGO",
+    "Et écris drop en DM pour la liste."
+   ],
+   "it": [
+    "LOGO",
+    ""
+   ]
+  }
+ ]
+}
