@@ -6,11 +6,10 @@
  },
  "slides": [
   {
-   "bg": "redbg",
-   "red": true,
+   "bg": "zel",
    "fr": [
-    "Ho perso<br><b>8.000 €</b>.<br><small>Poi ho fatto 3 scelte.</small>",
-    "J'ai perdu huit mille euros. Alors j'ai fait trois choix."
+    "<small>Ep. 3</small><br>Dopo 8.000 € persi<br>ho cambiato<br><b>3 cose.</b>",
+    "Après avoir perdu huit mille euros, j'ai changé trois choses."
    ],
    "it": [
     "",
