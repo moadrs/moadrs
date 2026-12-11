@@ -1,0 +1,70 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Raissgraphique//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:raiss-sito-0@raissgraphique
+DTSTAMP:20261211T080000Z
+DTSTART:20261211T113000Z
+DTEND:20261211T114500Z
+SUMMARY:📩 Messaggio: Numero 8 Parrucchiere
+DESCRIPTION:DOVE: https://wa.me/393395690422 · Allega: `numero8_sito.png`\n\nMESSAGGIO DA COPIARE:\nBuongiorno! Sono Moad di Raissgraphique\, faccio siti web per attività della zona.\nHo visto che Numero 8 non ha ancora un sito\, così vi ho preparato una bozza gratuita: si vede bene anche dal telefono e ha il pulsante per prenotare su WhatsApp. Ve la allego.\nNessun impegno: se vi piace ne parliamo\, altrimenti tenetela come idea. Buon lavoro!\n\nRicorda: allega l'immagine del sito (è nella chat con Claude).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Manda il messaggio a Numero 8 Parrucchiere
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:raiss-sito-1@raissgraphique
+DTSTAMP:20261211T080000Z
+DTSTART:20261212T113000Z
+DTEND:20261212T114500Z
+SUMMARY:📩 Messaggio: Pizz'Elia
+DESCRIPTION:DOVE: Instagram o Facebook (cerca "Pizz'Elia Fossano"). Tel. fisso 0172 243187. Allega: `pizzelia_sito.png`\n\nMESSAGGIO DA COPIARE:\nCiao! Sono Moad di Raissgraphique\, faccio siti per pizzerie e locali della zona.\nHo letto tante recensioni sulla vostra pizza a lievito madre e ho notato che non avete un sito: vi ho preparato una bozza gratuita\, con pizze vegane\, birre artigianali e il pulsante per ordinare. Ve la allego!\nNessun impegno\, se vi interessa ne parliamo.\n\nRicorda: allega l'immagine del sito (è nella chat con Claude).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Manda il messaggio a Pizz'Elia
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:raiss-sito-2@raissgraphique
+DTSTAMP:20261211T080000Z
+DTSTART:20261213T113000Z
+DTEND:20261213T114500Z
+SUMMARY:📩 Messaggio: La Pizzoteca
+DESCRIPTION:DOVE: Instagram o Facebook (cerca "La Pizzoteca Fossano"). Allega: `pizzoteca_sito.png`\n\nMESSAGGIO DA COPIARE:\nCiao! Sono Moad di Raissgraphique\, faccio siti per locali della zona.\nL'idea della pizzeria-biblioteca mi è piaciuta un sacco\, così vi ho preparato una bozza di sito "a catalogo"\, con il pulsante per ordinare da asporto. Ve la allego\, è gratis.\nSe vi piace ne parliamo\, altrimenti nessun problema. Buon lavoro!\n\nRicorda: allega l'immagine del sito (è nella chat con Claude).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Manda il messaggio a La Pizzoteca
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:raiss-sito-3@raissgraphique
+DTSTAMP:20261211T080000Z
+DTSTART:20261214T113000Z
+DTEND:20261214T114500Z
+SUMMARY:📩 Messaggio: Cremeria La Fontana
+DESCRIPTION:DOVE: Instagram o Facebook\, oppure di persona (è a Farigliano!). Tel. fisso 0173 76767. Allega: `cremeria_fontana_sito.png`\n\nMESSAGGIO DA COPIARE:\nCiao! Sono Moad\, anche io di Farigliano 🙂 Faccio siti e grafiche per le attività della zona (Raissgraphique).\nVi ho preparato una bozza gratuita di sito per la Cremeria\, che si vede bene anche dal telefono: ve la allego.\nSe vi piace ne parliamo quando passo in piazza\, altrimenti tenetela come idea!\n\nRicorda: allega l'immagine del sito (è nella chat con Claude).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Manda il messaggio a Cremeria La Fontana
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:raiss-sito-4@raissgraphique
+DTSTAMP:20261211T080000Z
+DTSTART:20261215T113000Z
+DTEND:20261215T114500Z
+SUMMARY:📩 Messaggio: Agriturismo Pianbosco
+DESCRIPTION:DOVE: Facebook/Instagram o il numero su Google Maps (cerca "Agriturismo Pianbosco"). Allega: `pianbosco_sito.png`\n\nMESSAGGIO DA COPIARE:\nBuongiorno! Sono Moad di Raissgraphique\, di Farigliano. Faccio siti web per agriturismi e locali delle Langhe.\nHo visto che non avete un sito vostro\, così vi ho preparato una bozza gratuita con la terrazza\, la cucina e il pulsante per prenotare un tavolo: ve la allego.\nNessun impegno: se vi interessa ne parliamo. Buona giornata!\n\nRicorda: allega l'immagine del sito (è nella chat con Claude).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Manda il messaggio a Agriturismo Pianbosco
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
